@@ -1,0 +1,5402 @@
+[
+  {
+    "formula": "I2",
+    "count": 621,
+    "elements": [
+      "I"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "I",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Sn",
+    "count": 356,
+    "elements": [
+      "Sn"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Sn",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "H2O",
+    "count": 179,
+    "elements": [
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "H",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Al",
+    "count": 150,
+    "elements": [
+      "Al"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Al",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "KCl",
+    "count": 143,
+    "elements": [
+      "Cl",
+      "K"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "PbO",
+    "count": 143,
+    "elements": [
+      "O",
+      "Pb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pb",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CuO",
+    "count": 137,
+    "elements": [
+      "Cu",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "PbF2",
+    "count": 121,
+    "elements": [
+      "F",
+      "Pb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pb",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "F",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "In",
+    "count": 117,
+    "elements": [
+      "In"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "In",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NaCl",
+    "count": 114,
+    "elements": [
+      "Cl",
+      "Na"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "B2O3",
+    "count": 106,
+    "elements": [
+      "B",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "B",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "FeAs",
+    "count": 98,
+    "elements": [
+      "As",
+      "Fe"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Fe",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "As",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "TeCl4",
+    "count": 89,
+    "elements": [
+      "Cl",
+      "Te"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Te",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ni2B",
+    "count": 69,
+    "elements": [
+      "B",
+      "Ni"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ni",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "B",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "AlCl3",
+    "count": 66,
+    "elements": [
+      "Al",
+      "Cl"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Al",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Bi",
+    "count": 64,
+    "elements": [
+      "Bi"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Bi",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "BaO",
+    "count": 60,
+    "elements": [
+      "Ba",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ba",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Br2",
+    "count": 47,
+    "elements": [
+      "Br"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Br",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Cl2",
+    "count": 47,
+    "elements": [
+      "Cl"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "LiCl",
+    "count": 45,
+    "elements": [
+      "Cl",
+      "Li"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Bi2O3",
+    "count": 44,
+    "elements": [
+      "Bi",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Bi",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Te",
+    "count": 40,
+    "elements": [
+      "Te"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Te",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "HCl",
+    "count": 38,
+    "elements": [
+      "Cl",
+      "H"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Pb",
+    "count": 37,
+    "elements": [
+      "Pb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pb",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "RbCl",
+    "count": 34,
+    "elements": [
+      "Cl",
+      "Rb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Rb",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CsCl",
+    "count": 31,
+    "elements": [
+      "Cl",
+      "Cs"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cs",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "K2CO3",
+    "count": 31,
+    "elements": [
+      "C",
+      "K",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ar",
+    "count": 30,
+    "elements": [
+      "Ar"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ar",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NaAs",
+    "count": 30,
+    "elements": [
+      "As",
+      "Na"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "As",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SrCl2",
+    "count": 28,
+    "elements": [
+      "Cl",
+      "Sr"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Sr",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "BaCl2",
+    "count": 26,
+    "elements": [
+      "Ba",
+      "Cl"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ba",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Sb",
+    "count": 26,
+    "elements": [
+      "Sb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Sb",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NaHO",
+    "count": 24,
+    "elements": [
+      "H",
+      "Na",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Au",
+    "count": 23,
+    "elements": [
+      "Au"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Au",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ga",
+    "count": 23,
+    "elements": [
+      "Ga"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ga",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "KF",
+    "count": 22,
+    "elements": [
+      "F",
+      "K"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "F",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Mo3Bi2O12",
+    "count": 22,
+    "elements": [
+      "Bi",
+      "Mo",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Mo",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "Bi",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_12",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "O2",
+    "count": 22,
+    "elements": [
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Cu",
+    "count": 21,
+    "elements": [
+      "Cu"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CuIn",
+    "count": 21,
+    "elements": [
+      "Cu",
+      "In"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "In",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "V2O5",
+    "count": 21,
+    "elements": [
+      "O",
+      "V"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "V",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_5",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CrCl3",
+    "count": 20,
+    "elements": [
+      "Cl",
+      "Cr"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cr",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "KAs",
+    "count": 19,
+    "elements": [
+      "As",
+      "K"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "As",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "As",
+    "count": 18,
+    "elements": [
+      "As"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "As",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "HBr",
+    "count": 18,
+    "elements": [
+      "Br",
+      "H"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Br",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Cd",
+    "count": 15,
+    "elements": [
+      "Cd"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cd",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Fe",
+    "count": 15,
+    "elements": [
+      "Fe"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Fe",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "H2",
+    "count": 15,
+    "elements": [
+      "H"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "H",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C",
+    "count": 13,
+    "elements": [
+      "C"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C2H6O",
+    "count": 13,
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_6",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "KI",
+    "count": 13,
+    "elements": [
+      "I",
+      "K"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Li2MoO4",
+    "count": 13,
+    "elements": [
+      "Li",
+      "Mo",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Mo",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Na2CO3",
+    "count": 13,
+    "elements": [
+      "C",
+      "Na",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CaCl2",
+    "count": 12,
+    "elements": [
+      "Ca",
+      "Cl"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ca",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Fe2O3",
+    "count": 12,
+    "elements": [
+      "Fe",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Fe",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "MoO3",
+    "count": 12,
+    "elements": [
+      "Mo",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Mo",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Na2O",
+    "count": 12,
+    "elements": [
+      "Na",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "PbCl2",
+    "count": 12,
+    "elements": [
+      "Cl",
+      "Pb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pb",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "PbO2",
+    "count": 12,
+    "elements": [
+      "O",
+      "Pb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pb",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SnI4",
+    "count": 11,
+    "elements": [
+      "I",
+      "Sn"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Sn",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Co",
+    "count": 10,
+    "elements": [
+      "Co"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Co",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Na",
+    "count": 10,
+    "elements": [
+      "Na"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CH4O",
+    "count": 9,
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Li",
+    "count": 9,
+    "elements": [
+      "Li"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NH3",
+    "count": 9,
+    "elements": [
+      "H",
+      "N"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "N",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Na2B4O7",
+    "count": 9,
+    "elements": [
+      "B",
+      "Na",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "B",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_7",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NaI",
+    "count": 9,
+    "elements": [
+      "I",
+      "Na"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C2H6O2",
+    "count": 8,
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_6",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Cl3I",
+    "count": 8,
+    "elements": [
+      "Cl",
+      "I"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cl",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Cu2O",
+    "count": 8,
+    "elements": [
+      "Cu",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "K",
+    "count": 8,
+    "elements": [
+      "K"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Li2WO4",
+    "count": 8,
+    "elements": [
+      "Li",
+      "O",
+      "W"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "W",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "LiBO2",
+    "count": 8,
+    "elements": [
+      "B",
+      "Li",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "B",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NH4Cl",
+    "count": 8,
+    "elements": [
+      "Cl",
+      "H",
+      "N"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "N",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ni",
+    "count": 8,
+    "elements": [
+      "Ni"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ni",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "TeBr4",
+    "count": 8,
+    "elements": [
+      "Br",
+      "Te"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Te",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Br",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "WO3",
+    "count": 8,
+    "elements": [
+      "O",
+      "W"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "W",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ba",
+    "count": 7,
+    "elements": [
+      "Ba"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ba",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NaF",
+    "count": 7,
+    "elements": [
+      "F",
+      "Na"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "F",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "PtCl2",
+    "count": 7,
+    "elements": [
+      "Cl",
+      "Pt"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pt",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SeCl2",
+    "count": 7,
+    "elements": [
+      "Cl",
+      "Se"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Se",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Al2O3",
+    "count": 6,
+    "elements": [
+      "Al",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Al",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CF4",
+    "count": 6,
+    "elements": [
+      "C",
+      "F"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "F",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CaAs",
+    "count": 6,
+    "elements": [
+      "As",
+      "Ca"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ca",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "As",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ce",
+    "count": 6,
+    "elements": [
+      "Ce"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ce",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ge",
+    "count": 6,
+    "elements": [
+      "Ge"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ge",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "H2O4S",
+    "count": 6,
+    "elements": [
+      "H",
+      "O",
+      "S"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "H",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "S",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "HF",
+    "count": 6,
+    "elements": [
+      "F",
+      "H"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "F",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "KHO",
+    "count": 6,
+    "elements": [
+      "H",
+      "K",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Li2CO3",
+    "count": 6,
+    "elements": [
+      "C",
+      "Li",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "MgO",
+    "count": 6,
+    "elements": [
+      "Mg",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Mg",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C2H6OS",
+    "count": 5,
+    "elements": [
+      "C",
+      "H",
+      "O",
+      "S"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_6",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "S",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C3H6O",
+    "count": 5,
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_6",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CNH3O2",
+    "count": 5,
+    "elements": [
+      "C",
+      "H",
+      "N",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "N",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CO2",
+    "count": 5,
+    "elements": [
+      "C",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ca",
+    "count": 5,
+    "elements": [
+      "Ca"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ca",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "KO4Cl",
+    "count": 5,
+    "elements": [
+      "Cl",
+      "K",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Mg",
+    "count": 5,
+    "elements": [
+      "Mg"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Mg",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Mo3K2O10",
+    "count": 5,
+    "elements": [
+      "K",
+      "Mo",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Mo",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "K",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_10",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "N2",
+    "count": 5,
+    "elements": [
+      "N"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "N",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Na2SiO3",
+    "count": 5,
+    "elements": [
+      "Na",
+      "O",
+      "Si"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Si",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Pt",
+    "count": 5,
+    "elements": [
+      "Pt"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pt",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "V2Pb2O7",
+    "count": 5,
+    "elements": [
+      "O",
+      "Pb",
+      "V"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "V",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Pb",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_7",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Zn",
+    "count": 5,
+    "elements": [
+      "Zn"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Zn",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "ZrBaO3",
+    "count": 5,
+    "elements": [
+      "Ba",
+      "O",
+      "Zr"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Zr",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ba",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ag2O",
+    "count": 4,
+    "elements": [
+      "Ag",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ag",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "BH3O3",
+    "count": 4,
+    "elements": [
+      "B",
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "B",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "BaCO3",
+    "count": 4,
+    "elements": [
+      "Ba",
+      "C",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ba",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "BaF2",
+    "count": 4,
+    "elements": [
+      "Ba",
+      "F"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ba",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "F",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C2N2H8",
+    "count": 4,
+    "elements": [
+      "C",
+      "H",
+      "N"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "N",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_8",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C2NH3",
+    "count": 4,
+    "elements": [
+      "C",
+      "H",
+      "N"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "N",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CdCl2",
+    "count": 4,
+    "elements": [
+      "Cd",
+      "Cl"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cd",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CoAs",
+    "count": 4,
+    "elements": [
+      "As",
+      "Co"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Co",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "As",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CuAg",
+    "count": 4,
+    "elements": [
+      "Ag",
+      "Cu"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ag",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CuBaO2",
+    "count": 4,
+    "elements": [
+      "Ba",
+      "Cu",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ba",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Gd2H16O20S3",
+    "count": 4,
+    "elements": [
+      "Gd",
+      "H",
+      "O",
+      "S"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Gd",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_16",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_20",
+      "[/ELEM]",
+      "[ELEM]",
+      "S",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NH5O",
+    "count": 4,
+    "elements": [
+      "H",
+      "N",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "N",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_5",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Na2B4H20O17",
+    "count": 4,
+    "elements": [
+      "B",
+      "H",
+      "Na",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "B",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_20",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_17",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Na2WO4",
+    "count": 4,
+    "elements": [
+      "Na",
+      "O",
+      "W"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "W",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "O2Te",
+    "count": 4,
+    "elements": [
+      "O",
+      "Te"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Te",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Rb",
+    "count": 4,
+    "elements": [
+      "Rb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Rb",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "As2Fe1.9Cr0.05Ni0.05",
+    "count": 3,
+    "elements": [
+      "As",
+      "Cr",
+      "Fe",
+      "Ni"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "As",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Fe",
+      "STOICH_1.9",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cr",
+      "STOICH_0.05",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ni",
+      "STOICH_0.05",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "AsRb",
+    "count": 3,
+    "elements": [
+      "As",
+      "Rb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "As",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Rb",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Cl",
+    "count": 3,
+    "elements": [
+      "Cl"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cl",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CoBr2",
+    "count": 3,
+    "elements": [
+      "Br",
+      "Co"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Co",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Br",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CoI2",
+    "count": 3,
+    "elements": [
+      "Co",
+      "I"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Co",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Cs",
+    "count": 3,
+    "elements": [
+      "Cs"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cs",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ga2O3",
+    "count": 3,
+    "elements": [
+      "Ga",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ga",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "He",
+    "count": 3,
+    "elements": [
+      "He"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "He",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "HgCl2",
+    "count": 3,
+    "elements": [
+      "Cl",
+      "Hg"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Hg",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "I",
+    "count": 3,
+    "elements": [
+      "I"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "I",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "K2Mo2O7",
+    "count": 3,
+    "elements": [
+      "K",
+      "Mo",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Mo",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_7",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "KVO3",
+    "count": 3,
+    "elements": [
+      "K",
+      "O",
+      "V"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "V",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Na2MoO4",
+    "count": 3,
+    "elements": [
+      "Mo",
+      "Na",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Mo",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NaBH4",
+    "count": 3,
+    "elements": [
+      "B",
+      "H",
+      "Na"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "B",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NaO",
+    "count": 3,
+    "elements": [
+      "Na",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "PbBr2",
+    "count": 3,
+    "elements": [
+      "Br",
+      "Pb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pb",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Br",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "PbI2",
+    "count": 3,
+    "elements": [
+      "I",
+      "Pb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pb",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "PbN2H8Cl6",
+    "count": 3,
+    "elements": [
+      "Cl",
+      "H",
+      "N",
+      "Pb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pb",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "N",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_8",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_6",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "TaBr5",
+    "count": 3,
+    "elements": [
+      "Br",
+      "Ta"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ta",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Br",
+      "STOICH_5",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Tl2O3",
+    "count": 3,
+    "elements": [
+      "O",
+      "Tl"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Tl",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "AgO",
+    "count": 2,
+    "elements": [
+      "Ag",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ag",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Al88Si12",
+    "count": 2,
+    "elements": [
+      "Al",
+      "Si"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Al",
+      "STOICH_88",
+      "[/ELEM]",
+      "[ELEM]",
+      "Si",
+      "STOICH_12",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "AsCs",
+    "count": 2,
+    "elements": [
+      "As",
+      "Cs"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "As",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cs",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Br",
+    "count": 2,
+    "elements": [
+      "Br"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Br",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C6H5Cl",
+    "count": 2,
+    "elements": [
+      "C",
+      "Cl",
+      "H"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_6",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_5",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C7H8",
+    "count": 2,
+    "elements": [
+      "C",
+      "H"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_7",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_8",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CBr4",
+    "count": 2,
+    "elements": [
+      "Br",
+      "C"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Br",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CN2H4O",
+    "count": 2,
+    "elements": [
+      "C",
+      "H",
+      "N",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "N",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CS2",
+    "count": 2,
+    "elements": [
+      "C",
+      "S"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "S",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CdO",
+    "count": 2,
+    "elements": [
+      "Cd",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cd",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Cr",
+    "count": 2,
+    "elements": [
+      "Cr"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cr",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "IrO2",
+    "count": 2,
+    "elements": [
+      "Ir",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ir",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "K2B4O7",
+    "count": 2,
+    "elements": [
+      "B",
+      "K",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "B",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_7",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "K2Cr2O7",
+    "count": 2,
+    "elements": [
+      "Cr",
+      "K",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cr",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_7",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "K2WO4",
+    "count": 2,
+    "elements": [
+      "K",
+      "O",
+      "W"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "W",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "KH13O7",
+    "count": 2,
+    "elements": [
+      "H",
+      "K",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_13",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_7",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "La",
+    "count": 2,
+    "elements": [
+      "La"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "La",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Li2O",
+    "count": 2,
+    "elements": [
+      "Li",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Li3VO4",
+    "count": 2,
+    "elements": [
+      "Li",
+      "O",
+      "V"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "V",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "LiHO",
+    "count": 2,
+    "elements": [
+      "H",
+      "Li",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "LiVO3",
+    "count": 2,
+    "elements": [
+      "Li",
+      "O",
+      "V"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "V",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "MnAs",
+    "count": 2,
+    "elements": [
+      "As",
+      "Mn"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Mn",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "As",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Mo4K2O13",
+    "count": 2,
+    "elements": [
+      "K",
+      "Mo",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Mo",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "K",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_13",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NH4I",
+    "count": 2,
+    "elements": [
+      "H",
+      "I",
+      "N"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "N",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NaBr",
+    "count": 2,
+    "elements": [
+      "Br",
+      "Na"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Br",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NaVO3",
+    "count": 2,
+    "elements": [
+      "Na",
+      "O",
+      "V"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "V",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NbI5",
+    "count": 2,
+    "elements": [
+      "I",
+      "Nb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Nb",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_5",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Nd",
+    "count": 2,
+    "elements": [
+      "Nd"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Nd",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NiO",
+    "count": 2,
+    "elements": [
+      "Ni",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ni",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Pb2P2O7",
+    "count": 2,
+    "elements": [
+      "O",
+      "P",
+      "Pb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pb",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "P",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_7",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Se",
+    "count": 2,
+    "elements": [
+      "Se"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Se",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SeCl4",
+    "count": 2,
+    "elements": [
+      "Cl",
+      "Se"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Se",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Si",
+    "count": 2,
+    "elements": [
+      "Si"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Si",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SnAu",
+    "count": 2,
+    "elements": [
+      "Au",
+      "Sn"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Sn",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Au",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SnS2",
+    "count": 2,
+    "elements": [
+      "S",
+      "Sn"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Sn",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "S",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SrCl3",
+    "count": 2,
+    "elements": [
+      "Cl",
+      "Sr"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Sr",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ta",
+    "count": 2,
+    "elements": [
+      "Ta"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ta",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Y",
+    "count": 2,
+    "elements": [
+      "Y"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Y",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ag",
+    "count": 1,
+    "elements": [
+      "Ag"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ag",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Al0.73Ge0.27",
+    "count": 1,
+    "elements": [
+      "Al",
+      "Ge"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Al",
+      "STOICH_0.73",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ge",
+      "STOICH_0.27",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Al0.995Mo0.005",
+    "count": 1,
+    "elements": [
+      "Al",
+      "Mo"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Al",
+      "STOICH_0.995",
+      "[/ELEM]",
+      "[ELEM]",
+      "Mo",
+      "STOICH_0.005",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "As3Ba2",
+    "count": 1,
+    "elements": [
+      "As",
+      "Ba"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "As",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ba",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "AsAg",
+    "count": 1,
+    "elements": [
+      "Ag",
+      "As"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "As",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ag",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "BHF4",
+    "count": 1,
+    "elements": [
+      "B",
+      "F",
+      "H"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "B",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "F",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Bi2CuO4",
+    "count": 1,
+    "elements": [
+      "Bi",
+      "Cu",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Bi",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Bi2Te3",
+    "count": 1,
+    "elements": [
+      "Bi",
+      "Te"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Bi",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Te",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "BiBr3",
+    "count": 1,
+    "elements": [
+      "Bi",
+      "Br"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Bi",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Br",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "BiCl3",
+    "count": 1,
+    "elements": [
+      "Bi",
+      "Cl"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Bi",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C10H20O2",
+    "count": 1,
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_10",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_20",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C10NH23",
+    "count": 1,
+    "elements": [
+      "C",
+      "H",
+      "N"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_10",
+      "[/ELEM]",
+      "[ELEM]",
+      "N",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_23",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C2H4O2",
+    "count": 1,
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C4H6O2",
+    "count": 1,
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_6",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "C7H8O",
+    "count": 1,
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_7",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_8",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CCl4",
+    "count": 1,
+    "elements": [
+      "C",
+      "Cl"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CO",
+    "count": 1,
+    "elements": [
+      "C",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Cd3B2O6",
+    "count": 1,
+    "elements": [
+      "B",
+      "Cd",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cd",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "B",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_6",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ce0.78Ni0.22",
+    "count": 1,
+    "elements": [
+      "Ce",
+      "Ni"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ce",
+      "STOICH_0.78",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ni",
+      "STOICH_0.22",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CeO2",
+    "count": 1,
+    "elements": [
+      "Ce",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ce",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CoCl2",
+    "count": 1,
+    "elements": [
+      "Cl",
+      "Co"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Co",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CoO",
+    "count": 1,
+    "elements": [
+      "Co",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Co",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Cr2H36O30S3",
+    "count": 1,
+    "elements": [
+      "Cr",
+      "H",
+      "O",
+      "S"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cr",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_36",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_30",
+      "[/ELEM]",
+      "[ELEM]",
+      "S",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CrAs",
+    "count": 1,
+    "elements": [
+      "As",
+      "Cr"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cr",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "As",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Cs2MoO4",
+    "count": 1,
+    "elements": [
+      "Cs",
+      "Mo",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cs",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Mo",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Cs4P2O7",
+    "count": 1,
+    "elements": [
+      "Cs",
+      "O",
+      "P"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cs",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "P",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_7",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CsHO",
+    "count": 1,
+    "elements": [
+      "Cs",
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cs",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Cu3BaO4",
+    "count": 1,
+    "elements": [
+      "Ba",
+      "Cu",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ba",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CuAg0.7In0.3",
+    "count": 1,
+    "elements": [
+      "Ag",
+      "Cu",
+      "In"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ag",
+      "STOICH_0.7",
+      "[/ELEM]",
+      "[ELEM]",
+      "In",
+      "STOICH_0.3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CuCd",
+    "count": 1,
+    "elements": [
+      "Cd",
+      "Cu"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cd",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CuCl2",
+    "count": 1,
+    "elements": [
+      "Cl",
+      "Cu"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CuH4O2Cl2",
+    "count": 1,
+    "elements": [
+      "Cl",
+      "Cu",
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CuI",
+    "count": 1,
+    "elements": [
+      "Cu",
+      "I"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CuO2",
+    "count": 1,
+    "elements": [
+      "Cu",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CuTl",
+    "count": 1,
+    "elements": [
+      "Cu",
+      "Tl"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Tl",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "CuZn",
+    "count": 1,
+    "elements": [
+      "Cu",
+      "Zn"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Zn",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "FeBr2",
+    "count": 1,
+    "elements": [
+      "Br",
+      "Fe"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Fe",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Br",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Gd",
+    "count": 1,
+    "elements": [
+      "Gd"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Gd",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ge0.75Rh0.25",
+    "count": 1,
+    "elements": [
+      "Ge",
+      "Rh"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ge",
+      "STOICH_0.75",
+      "[/ELEM]",
+      "[ELEM]",
+      "Rh",
+      "STOICH_0.25",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "GeI4",
+    "count": 1,
+    "elements": [
+      "Ge",
+      "I"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ge",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "GeIr",
+    "count": 1,
+    "elements": [
+      "Ge",
+      "Ir"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ge",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ir",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "GePd",
+    "count": 1,
+    "elements": [
+      "Ge",
+      "Pd"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ge",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Pd",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "H218O",
+    "count": 1,
+    "elements": [
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "H",
+      "STOICH_218",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "H2O2",
+    "count": 1,
+    "elements": [
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "H",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "H2P3",
+    "count": 1,
+    "elements": [
+      "H",
+      "P"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "H",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "P",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "H3PO2",
+    "count": 1,
+    "elements": [
+      "H",
+      "O",
+      "P"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "H",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "P",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "HI",
+    "count": 1,
+    "elements": [
+      "H",
+      "I"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "HO",
+    "count": 1,
+    "elements": [
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "HO4Cl",
+    "count": 1,
+    "elements": [
+      "Cl",
+      "H",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "InBr3",
+    "count": 1,
+    "elements": [
+      "Br",
+      "In"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "In",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Br",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ir",
+    "count": 1,
+    "elements": [
+      "Ir"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ir",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "K2MoO4",
+    "count": 1,
+    "elements": [
+      "K",
+      "Mo",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Mo",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "KCNS",
+    "count": 1,
+    "elements": [
+      "C",
+      "K",
+      "N",
+      "S"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "N",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "S",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "KCO3",
+    "count": 1,
+    "elements": [
+      "C",
+      "K",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "K",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Li2B4O7",
+    "count": 1,
+    "elements": [
+      "B",
+      "Li",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "B",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_7",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Li2O4S",
+    "count": 1,
+    "elements": [
+      "Li",
+      "O",
+      "S"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "S",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "LiAs",
+    "count": 1,
+    "elements": [
+      "As",
+      "Li"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "As",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "LiF",
+    "count": 1,
+    "elements": [
+      "F",
+      "Li"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "F",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "LiI",
+    "count": 1,
+    "elements": [
+      "I",
+      "Li"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Li",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "MgCu",
+    "count": 1,
+    "elements": [
+      "Cu",
+      "Mg"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Mg",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cu",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "MnCl2",
+    "count": 1,
+    "elements": [
+      "Cl",
+      "Mn"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Mn",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Mo2Cs2O7",
+    "count": 1,
+    "elements": [
+      "Cs",
+      "Mo",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Mo",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cs",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_7",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "MoCl5",
+    "count": 1,
+    "elements": [
+      "Cl",
+      "Mo"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Mo",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_5",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "N2H6O",
+    "count": 1,
+    "elements": [
+      "H",
+      "N",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "N",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_6",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "N2H6O4S",
+    "count": 1,
+    "elements": [
+      "H",
+      "N",
+      "O",
+      "S"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "N",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_6",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "S",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NH5F2",
+    "count": 1,
+    "elements": [
+      "F",
+      "H",
+      "N"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "N",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_5",
+      "[/ELEM]",
+      "[ELEM]",
+      "F",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NHO3",
+    "count": 1,
+    "elements": [
+      "H",
+      "N",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "N",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NO3",
+    "count": 1,
+    "elements": [
+      "N",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "N",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Na2AcC2H3O3",
+    "count": 1,
+    "elements": [
+      "Ac",
+      "C",
+      "H",
+      "Na",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ac",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "C",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Na2Mo2O7",
+    "count": 1,
+    "elements": [
+      "Mo",
+      "Na",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Mo",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_7",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Na2O2",
+    "count": 1,
+    "elements": [
+      "Na",
+      "O"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Na2O4S",
+    "count": 1,
+    "elements": [
+      "Na",
+      "O",
+      "S"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "S",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Na2W2O7",
+    "count": 1,
+    "elements": [
+      "Na",
+      "O",
+      "W"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "W",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_7",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NaSb",
+    "count": 1,
+    "elements": [
+      "Na",
+      "Sb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Na",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Sb",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NdCl3",
+    "count": 1,
+    "elements": [
+      "Cl",
+      "Nd"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Nd",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ni3B",
+    "count": 1,
+    "elements": [
+      "B",
+      "Ni"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ni",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "B",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NiAs",
+    "count": 1,
+    "elements": [
+      "As",
+      "Ni"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ni",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "As",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "NiBr2",
+    "count": 1,
+    "elements": [
+      "Br",
+      "Ni"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ni",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Br",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "P2O5",
+    "count": 1,
+    "elements": [
+      "O",
+      "P"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "P",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_5",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "PBr5",
+    "count": 1,
+    "elements": [
+      "Br",
+      "P"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "P",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Br",
+      "STOICH_5",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Pb3O4",
+    "count": 1,
+    "elements": [
+      "O",
+      "Pb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pb",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "PbHPO4",
+    "count": 1,
+    "elements": [
+      "H",
+      "O",
+      "P",
+      "Pb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pb",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "P",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "PdCl2",
+    "count": 1,
+    "elements": [
+      "Cl",
+      "Pd"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pd",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "PdSb",
+    "count": 1,
+    "elements": [
+      "Pd",
+      "Sb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Pd",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Sb",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Rb2Mo2O7",
+    "count": 1,
+    "elements": [
+      "Mo",
+      "O",
+      "Rb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Rb",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Mo",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_7",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Rb5As3O10",
+    "count": 1,
+    "elements": [
+      "As",
+      "O",
+      "Rb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Rb",
+      "STOICH_5",
+      "[/ELEM]",
+      "[ELEM]",
+      "As",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_10",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "RbHO",
+    "count": 1,
+    "elements": [
+      "H",
+      "O",
+      "Rb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Rb",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "RbI",
+    "count": 1,
+    "elements": [
+      "I",
+      "Rb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Rb",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "S",
+    "count": 1,
+    "elements": [
+      "S"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "S",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SbBa",
+    "count": 1,
+    "elements": [
+      "Ba",
+      "Sb"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Sb",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ba",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SiCa",
+    "count": 1,
+    "elements": [
+      "Ca",
+      "Si"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Si",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Ca",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SiCl4",
+    "count": 1,
+    "elements": [
+      "Cl",
+      "Si"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Si",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SnBr2",
+    "count": 1,
+    "elements": [
+      "Br",
+      "Sn"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Sn",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Br",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SnCl2",
+    "count": 1,
+    "elements": [
+      "Cl",
+      "Sn"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Sn",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SrCO3",
+    "count": 1,
+    "elements": [
+      "C",
+      "O",
+      "Sr"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Sr",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "C",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_3",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SrF2",
+    "count": 1,
+    "elements": [
+      "F",
+      "Sr"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Sr",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "F",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "SrH12O6Cl2",
+    "count": 1,
+    "elements": [
+      "Cl",
+      "H",
+      "O",
+      "Sr"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Sr",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "H",
+      "STOICH_12",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_6",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "TaCl5",
+    "count": 1,
+    "elements": [
+      "Cl",
+      "Ta"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ta",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_5",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "TeI4",
+    "count": 1,
+    "elements": [
+      "I",
+      "Te"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Te",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "I",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Ti",
+    "count": 1,
+    "elements": [
+      "Ti"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Ti",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Tl",
+    "count": 1,
+    "elements": [
+      "Tl"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Tl",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "Tl2O4S",
+    "count": 1,
+    "elements": [
+      "O",
+      "S",
+      "Tl"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Tl",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_4",
+      "[/ELEM]",
+      "[ELEM]",
+      "S",
+      "STOICH_1",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "V2SrO6",
+    "count": 1,
+    "elements": [
+      "O",
+      "Sr",
+      "V"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "V",
+      "STOICH_2",
+      "[/ELEM]",
+      "[ELEM]",
+      "Sr",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_6",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "V3NaO8",
+    "count": 1,
+    "elements": [
+      "Na",
+      "O",
+      "V"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "V",
+      "STOICH_3",
+      "[/ELEM]",
+      "[ELEM]",
+      "Na",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "O",
+      "STOICH_8",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "VP2",
+    "count": 1,
+    "elements": [
+      "P",
+      "V"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "V",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "P",
+      "STOICH_2",
+      "[/ELEM]"
+    ]
+  },
+  {
+    "formula": "ZrCl4",
+    "count": 1,
+    "elements": [
+      "Cl",
+      "Zr"
+    ],
+    "formula_object_tokens": [
+      "[ELEM]",
+      "Zr",
+      "STOICH_1",
+      "[/ELEM]",
+      "[ELEM]",
+      "Cl",
+      "STOICH_4",
+      "[/ELEM]"
+    ]
+  }
+]

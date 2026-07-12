@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="contact.title">Crystal AI Contact</title>
+    <link rel="stylesheet" href="/static/style.css?v=20260506-5" />
+  </head>
+  <body>
+    <nav class="global-nav" aria-label="Primary navigation">
+      <div class="global-nav-inner">
+        <a class="logo-text" href="/" data-i18n="nav.logo">AI for Crystal</a>
+        <div class="nav-links" id="nav-links">
+          <a class="nav-link" href="/" data-i18n="nav.home">Home</a>
+          <a class="nav-link" href="/predictor" data-i18n="nav.model">Model</a>
+          <a class="nav-link" href="/search" data-i18n="nav.database">Database</a>
+          <a class="nav-link" href="/blog" data-i18n="nav.blog">Blog</a>
+          <a class="nav-link nav-link-active" href="/contact" data-i18n="nav.contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button class="lang-toggle" id="lang-toggle" type="button">中文</button>
+          <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-controls="nav-links"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+            data-i18n-aria-label="nav.menuAria"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="page">
+      <main class="content content-single">
+        <section class="card contact-card">
+          <p class="contact-paragraph" data-i18n-html="contact.message">
+            Thank you for visiting this project. I am X XX, the maintainer of this
+            website and dataset pipeline. If you find any bug, please contact me by email at
+            <a class="contact-email" href="mailto:yuanxiuliang8@outlook.com">yuanxiuliang8@outlook.com</a>.
+          </p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <p data-i18n-html="footer.note">
+            Note: this is a demonstration using a dummy-trained model. Predictions are for
+            illustration only and are <strong>not</strong> experimental recommendations.
+          </p>
+          <p class="maintainer">
+            <span data-i18n="footer.maintained">Maintained by</span>
+            <strong>X XX</strong>
+            (<a href="mailto:yuanxiuliang8@outlook.com">yuanxiuliang8@outlook.com</a>)
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="/static/i18n.js?v=20260506-7"></script>
+  </body>
+</html>

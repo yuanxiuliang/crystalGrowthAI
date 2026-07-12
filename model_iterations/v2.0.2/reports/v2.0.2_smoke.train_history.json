@@ -1,0 +1,37 @@
+{
+  "best_epoch": 1,
+  "best_val_loss": 11.34694938659668,
+  "history": {
+    "train_loss": [
+      14.484061164855957
+    ],
+    "train_nonchem_loss": [
+      6.4460788917541505
+    ],
+    "train_stoich_loss": [
+      3.6971286296844483
+    ],
+    "train_elem_loss": [
+      4.340853595733643
+    ],
+    "val_loss": [
+      11.34694938659668
+    ],
+    "val_nonchem_loss": [
+      4.989795875549317
+    ],
+    "val_stoich_loss": [
+      2.346422719955444
+    ],
+    "val_elem_loss": [
+      4.010730600357055
+    ]
+  },
+  "loss_hparams": {
+    "lambda_stoich": 1.0,
+    "lambda_elem": 1.0,
+    "lambda_y": 0.6,
+    "tau": 0.7,
+    "alpha": 0.2
+  }
+}

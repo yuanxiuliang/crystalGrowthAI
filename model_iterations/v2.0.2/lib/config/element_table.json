@@ -1,0 +1,3194 @@
+{
+  "records": [
+    {
+      "symbol": "H",
+      "Z": 1,
+      "group": 1,
+      "period": 1,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_1",
+      "z_token": "Z_1"
+    },
+    {
+      "symbol": "He",
+      "Z": 2,
+      "group": 18,
+      "period": 1,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_1",
+      "z_token": "Z_2"
+    },
+    {
+      "symbol": "Li",
+      "Z": 3,
+      "group": 1,
+      "period": 2,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_3"
+    },
+    {
+      "symbol": "Be",
+      "Z": 4,
+      "group": 2,
+      "period": 2,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_4"
+    },
+    {
+      "symbol": "B",
+      "Z": 5,
+      "group": 13,
+      "period": 2,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_5"
+    },
+    {
+      "symbol": "C",
+      "Z": 6,
+      "group": 14,
+      "period": 2,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_6"
+    },
+    {
+      "symbol": "N",
+      "Z": 7,
+      "group": 15,
+      "period": 2,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_7"
+    },
+    {
+      "symbol": "O",
+      "Z": 8,
+      "group": 16,
+      "period": 2,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_8"
+    },
+    {
+      "symbol": "F",
+      "Z": 9,
+      "group": 17,
+      "period": 2,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_9"
+    },
+    {
+      "symbol": "Ne",
+      "Z": 10,
+      "group": 18,
+      "period": 2,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_10"
+    },
+    {
+      "symbol": "Na",
+      "Z": 11,
+      "group": 1,
+      "period": 3,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_11"
+    },
+    {
+      "symbol": "Mg",
+      "Z": 12,
+      "group": 2,
+      "period": 3,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_12"
+    },
+    {
+      "symbol": "Al",
+      "Z": 13,
+      "group": 13,
+      "period": 3,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_13"
+    },
+    {
+      "symbol": "Si",
+      "Z": 14,
+      "group": 14,
+      "period": 3,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_14"
+    },
+    {
+      "symbol": "P",
+      "Z": 15,
+      "group": 15,
+      "period": 3,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_15"
+    },
+    {
+      "symbol": "S",
+      "Z": 16,
+      "group": 16,
+      "period": 3,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_16"
+    },
+    {
+      "symbol": "Cl",
+      "Z": 17,
+      "group": 17,
+      "period": 3,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_17"
+    },
+    {
+      "symbol": "Ar",
+      "Z": 18,
+      "group": 18,
+      "period": 3,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_18"
+    },
+    {
+      "symbol": "K",
+      "Z": 19,
+      "group": 1,
+      "period": 4,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_19"
+    },
+    {
+      "symbol": "Ca",
+      "Z": 20,
+      "group": 2,
+      "period": 4,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_20"
+    },
+    {
+      "symbol": "Sc",
+      "Z": 21,
+      "group": 3,
+      "period": 4,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_21"
+    },
+    {
+      "symbol": "Ti",
+      "Z": 22,
+      "group": 4,
+      "period": 4,
+      "group_token": "GROUP_4",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_22"
+    },
+    {
+      "symbol": "V",
+      "Z": 23,
+      "group": 5,
+      "period": 4,
+      "group_token": "GROUP_5",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_23"
+    },
+    {
+      "symbol": "Cr",
+      "Z": 24,
+      "group": 6,
+      "period": 4,
+      "group_token": "GROUP_6",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_24"
+    },
+    {
+      "symbol": "Mn",
+      "Z": 25,
+      "group": 7,
+      "period": 4,
+      "group_token": "GROUP_7",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_25"
+    },
+    {
+      "symbol": "Fe",
+      "Z": 26,
+      "group": 8,
+      "period": 4,
+      "group_token": "GROUP_8",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_26"
+    },
+    {
+      "symbol": "Co",
+      "Z": 27,
+      "group": 9,
+      "period": 4,
+      "group_token": "GROUP_9",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_27"
+    },
+    {
+      "symbol": "Ni",
+      "Z": 28,
+      "group": 10,
+      "period": 4,
+      "group_token": "GROUP_10",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_28"
+    },
+    {
+      "symbol": "Cu",
+      "Z": 29,
+      "group": 11,
+      "period": 4,
+      "group_token": "GROUP_11",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_29"
+    },
+    {
+      "symbol": "Zn",
+      "Z": 30,
+      "group": 12,
+      "period": 4,
+      "group_token": "GROUP_12",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_30"
+    },
+    {
+      "symbol": "Ga",
+      "Z": 31,
+      "group": 13,
+      "period": 4,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_31"
+    },
+    {
+      "symbol": "Ge",
+      "Z": 32,
+      "group": 14,
+      "period": 4,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_32"
+    },
+    {
+      "symbol": "As",
+      "Z": 33,
+      "group": 15,
+      "period": 4,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_33"
+    },
+    {
+      "symbol": "Se",
+      "Z": 34,
+      "group": 16,
+      "period": 4,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_34"
+    },
+    {
+      "symbol": "Br",
+      "Z": 35,
+      "group": 17,
+      "period": 4,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_35"
+    },
+    {
+      "symbol": "Kr",
+      "Z": 36,
+      "group": 18,
+      "period": 4,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_36"
+    },
+    {
+      "symbol": "Rb",
+      "Z": 37,
+      "group": 1,
+      "period": 5,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_37"
+    },
+    {
+      "symbol": "Sr",
+      "Z": 38,
+      "group": 2,
+      "period": 5,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_38"
+    },
+    {
+      "symbol": "Y",
+      "Z": 39,
+      "group": 3,
+      "period": 5,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_39"
+    },
+    {
+      "symbol": "Zr",
+      "Z": 40,
+      "group": 4,
+      "period": 5,
+      "group_token": "GROUP_4",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_40"
+    },
+    {
+      "symbol": "Nb",
+      "Z": 41,
+      "group": 5,
+      "period": 5,
+      "group_token": "GROUP_5",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_41"
+    },
+    {
+      "symbol": "Mo",
+      "Z": 42,
+      "group": 6,
+      "period": 5,
+      "group_token": "GROUP_6",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_42"
+    },
+    {
+      "symbol": "Tc",
+      "Z": 43,
+      "group": 7,
+      "period": 5,
+      "group_token": "GROUP_7",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_43"
+    },
+    {
+      "symbol": "Ru",
+      "Z": 44,
+      "group": 8,
+      "period": 5,
+      "group_token": "GROUP_8",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_44"
+    },
+    {
+      "symbol": "Rh",
+      "Z": 45,
+      "group": 9,
+      "period": 5,
+      "group_token": "GROUP_9",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_45"
+    },
+    {
+      "symbol": "Pd",
+      "Z": 46,
+      "group": 10,
+      "period": 5,
+      "group_token": "GROUP_10",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_46"
+    },
+    {
+      "symbol": "Ag",
+      "Z": 47,
+      "group": 11,
+      "period": 5,
+      "group_token": "GROUP_11",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_47"
+    },
+    {
+      "symbol": "Cd",
+      "Z": 48,
+      "group": 12,
+      "period": 5,
+      "group_token": "GROUP_12",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_48"
+    },
+    {
+      "symbol": "In",
+      "Z": 49,
+      "group": 13,
+      "period": 5,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_49"
+    },
+    {
+      "symbol": "Sn",
+      "Z": 50,
+      "group": 14,
+      "period": 5,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_50"
+    },
+    {
+      "symbol": "Sb",
+      "Z": 51,
+      "group": 15,
+      "period": 5,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_51"
+    },
+    {
+      "symbol": "Te",
+      "Z": 52,
+      "group": 16,
+      "period": 5,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_52"
+    },
+    {
+      "symbol": "I",
+      "Z": 53,
+      "group": 17,
+      "period": 5,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_53"
+    },
+    {
+      "symbol": "Xe",
+      "Z": 54,
+      "group": 18,
+      "period": 5,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_54"
+    },
+    {
+      "symbol": "Cs",
+      "Z": 55,
+      "group": 1,
+      "period": 6,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_55"
+    },
+    {
+      "symbol": "Ba",
+      "Z": 56,
+      "group": 2,
+      "period": 6,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_56"
+    },
+    {
+      "symbol": "La",
+      "Z": 57,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_57"
+    },
+    {
+      "symbol": "Ce",
+      "Z": 58,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_58"
+    },
+    {
+      "symbol": "Pr",
+      "Z": 59,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_59"
+    },
+    {
+      "symbol": "Nd",
+      "Z": 60,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_60"
+    },
+    {
+      "symbol": "Pm",
+      "Z": 61,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_61"
+    },
+    {
+      "symbol": "Sm",
+      "Z": 62,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_62"
+    },
+    {
+      "symbol": "Eu",
+      "Z": 63,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_63"
+    },
+    {
+      "symbol": "Gd",
+      "Z": 64,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_64"
+    },
+    {
+      "symbol": "Tb",
+      "Z": 65,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_65"
+    },
+    {
+      "symbol": "Dy",
+      "Z": 66,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_66"
+    },
+    {
+      "symbol": "Ho",
+      "Z": 67,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_67"
+    },
+    {
+      "symbol": "Er",
+      "Z": 68,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_68"
+    },
+    {
+      "symbol": "Tm",
+      "Z": 69,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_69"
+    },
+    {
+      "symbol": "Yb",
+      "Z": 70,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_70"
+    },
+    {
+      "symbol": "Lu",
+      "Z": 71,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_71"
+    },
+    {
+      "symbol": "Hf",
+      "Z": 72,
+      "group": 4,
+      "period": 6,
+      "group_token": "GROUP_4",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_72"
+    },
+    {
+      "symbol": "Ta",
+      "Z": 73,
+      "group": 5,
+      "period": 6,
+      "group_token": "GROUP_5",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_73"
+    },
+    {
+      "symbol": "W",
+      "Z": 74,
+      "group": 6,
+      "period": 6,
+      "group_token": "GROUP_6",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_74"
+    },
+    {
+      "symbol": "Re",
+      "Z": 75,
+      "group": 7,
+      "period": 6,
+      "group_token": "GROUP_7",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_75"
+    },
+    {
+      "symbol": "Os",
+      "Z": 76,
+      "group": 8,
+      "period": 6,
+      "group_token": "GROUP_8",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_76"
+    },
+    {
+      "symbol": "Ir",
+      "Z": 77,
+      "group": 9,
+      "period": 6,
+      "group_token": "GROUP_9",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_77"
+    },
+    {
+      "symbol": "Pt",
+      "Z": 78,
+      "group": 10,
+      "period": 6,
+      "group_token": "GROUP_10",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_78"
+    },
+    {
+      "symbol": "Au",
+      "Z": 79,
+      "group": 11,
+      "period": 6,
+      "group_token": "GROUP_11",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_79"
+    },
+    {
+      "symbol": "Hg",
+      "Z": 80,
+      "group": 12,
+      "period": 6,
+      "group_token": "GROUP_12",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_80"
+    },
+    {
+      "symbol": "Tl",
+      "Z": 81,
+      "group": 13,
+      "period": 6,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_81"
+    },
+    {
+      "symbol": "Pb",
+      "Z": 82,
+      "group": 14,
+      "period": 6,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_82"
+    },
+    {
+      "symbol": "Bi",
+      "Z": 83,
+      "group": 15,
+      "period": 6,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_83"
+    },
+    {
+      "symbol": "Po",
+      "Z": 84,
+      "group": 16,
+      "period": 6,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_84"
+    },
+    {
+      "symbol": "At",
+      "Z": 85,
+      "group": 17,
+      "period": 6,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_85"
+    },
+    {
+      "symbol": "Rn",
+      "Z": 86,
+      "group": 18,
+      "period": 6,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_86"
+    },
+    {
+      "symbol": "Fr",
+      "Z": 87,
+      "group": 1,
+      "period": 7,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_87"
+    },
+    {
+      "symbol": "Ra",
+      "Z": 88,
+      "group": 2,
+      "period": 7,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_88"
+    },
+    {
+      "symbol": "Ac",
+      "Z": 89,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_89"
+    },
+    {
+      "symbol": "Th",
+      "Z": 90,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_90"
+    },
+    {
+      "symbol": "Pa",
+      "Z": 91,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_91"
+    },
+    {
+      "symbol": "U",
+      "Z": 92,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_92"
+    },
+    {
+      "symbol": "Np",
+      "Z": 93,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_93"
+    },
+    {
+      "symbol": "Pu",
+      "Z": 94,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_94"
+    },
+    {
+      "symbol": "Am",
+      "Z": 95,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_95"
+    },
+    {
+      "symbol": "Cm",
+      "Z": 96,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_96"
+    },
+    {
+      "symbol": "Bk",
+      "Z": 97,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_97"
+    },
+    {
+      "symbol": "Cf",
+      "Z": 98,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_98"
+    },
+    {
+      "symbol": "Es",
+      "Z": 99,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_99"
+    },
+    {
+      "symbol": "Fm",
+      "Z": 100,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_100"
+    },
+    {
+      "symbol": "Md",
+      "Z": 101,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_101"
+    },
+    {
+      "symbol": "No",
+      "Z": 102,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_102"
+    },
+    {
+      "symbol": "Lr",
+      "Z": 103,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_103"
+    },
+    {
+      "symbol": "Rf",
+      "Z": 104,
+      "group": 4,
+      "period": 7,
+      "group_token": "GROUP_4",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_104"
+    },
+    {
+      "symbol": "Db",
+      "Z": 105,
+      "group": 5,
+      "period": 7,
+      "group_token": "GROUP_5",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_105"
+    },
+    {
+      "symbol": "Sg",
+      "Z": 106,
+      "group": 6,
+      "period": 7,
+      "group_token": "GROUP_6",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_106"
+    },
+    {
+      "symbol": "Bh",
+      "Z": 107,
+      "group": 7,
+      "period": 7,
+      "group_token": "GROUP_7",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_107"
+    },
+    {
+      "symbol": "Hs",
+      "Z": 108,
+      "group": 8,
+      "period": 7,
+      "group_token": "GROUP_8",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_108"
+    },
+    {
+      "symbol": "Mt",
+      "Z": 109,
+      "group": 9,
+      "period": 7,
+      "group_token": "GROUP_9",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_109"
+    },
+    {
+      "symbol": "Ds",
+      "Z": 110,
+      "group": 10,
+      "period": 7,
+      "group_token": "GROUP_10",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_110"
+    },
+    {
+      "symbol": "Rg",
+      "Z": 111,
+      "group": 11,
+      "period": 7,
+      "group_token": "GROUP_11",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_111"
+    },
+    {
+      "symbol": "Cn",
+      "Z": 112,
+      "group": 12,
+      "period": 7,
+      "group_token": "GROUP_12",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_112"
+    },
+    {
+      "symbol": "Nh",
+      "Z": 113,
+      "group": 13,
+      "period": 7,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_113"
+    },
+    {
+      "symbol": "Fl",
+      "Z": 114,
+      "group": 14,
+      "period": 7,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_114"
+    },
+    {
+      "symbol": "Mc",
+      "Z": 115,
+      "group": 15,
+      "period": 7,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_115"
+    },
+    {
+      "symbol": "Lv",
+      "Z": 116,
+      "group": 16,
+      "period": 7,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_116"
+    },
+    {
+      "symbol": "Ts",
+      "Z": 117,
+      "group": 17,
+      "period": 7,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_117"
+    },
+    {
+      "symbol": "Og",
+      "Z": 118,
+      "group": 18,
+      "period": 7,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_118"
+    }
+  ],
+  "by_symbol": {
+    "H": {
+      "symbol": "H",
+      "Z": 1,
+      "group": 1,
+      "period": 1,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_1",
+      "z_token": "Z_1"
+    },
+    "He": {
+      "symbol": "He",
+      "Z": 2,
+      "group": 18,
+      "period": 1,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_1",
+      "z_token": "Z_2"
+    },
+    "Li": {
+      "symbol": "Li",
+      "Z": 3,
+      "group": 1,
+      "period": 2,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_3"
+    },
+    "Be": {
+      "symbol": "Be",
+      "Z": 4,
+      "group": 2,
+      "period": 2,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_4"
+    },
+    "B": {
+      "symbol": "B",
+      "Z": 5,
+      "group": 13,
+      "period": 2,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_5"
+    },
+    "C": {
+      "symbol": "C",
+      "Z": 6,
+      "group": 14,
+      "period": 2,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_6"
+    },
+    "N": {
+      "symbol": "N",
+      "Z": 7,
+      "group": 15,
+      "period": 2,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_7"
+    },
+    "O": {
+      "symbol": "O",
+      "Z": 8,
+      "group": 16,
+      "period": 2,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_8"
+    },
+    "F": {
+      "symbol": "F",
+      "Z": 9,
+      "group": 17,
+      "period": 2,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_9"
+    },
+    "Ne": {
+      "symbol": "Ne",
+      "Z": 10,
+      "group": 18,
+      "period": 2,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_10"
+    },
+    "Na": {
+      "symbol": "Na",
+      "Z": 11,
+      "group": 1,
+      "period": 3,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_11"
+    },
+    "Mg": {
+      "symbol": "Mg",
+      "Z": 12,
+      "group": 2,
+      "period": 3,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_12"
+    },
+    "Al": {
+      "symbol": "Al",
+      "Z": 13,
+      "group": 13,
+      "period": 3,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_13"
+    },
+    "Si": {
+      "symbol": "Si",
+      "Z": 14,
+      "group": 14,
+      "period": 3,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_14"
+    },
+    "P": {
+      "symbol": "P",
+      "Z": 15,
+      "group": 15,
+      "period": 3,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_15"
+    },
+    "S": {
+      "symbol": "S",
+      "Z": 16,
+      "group": 16,
+      "period": 3,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_16"
+    },
+    "Cl": {
+      "symbol": "Cl",
+      "Z": 17,
+      "group": 17,
+      "period": 3,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_17"
+    },
+    "Ar": {
+      "symbol": "Ar",
+      "Z": 18,
+      "group": 18,
+      "period": 3,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_18"
+    },
+    "K": {
+      "symbol": "K",
+      "Z": 19,
+      "group": 1,
+      "period": 4,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_19"
+    },
+    "Ca": {
+      "symbol": "Ca",
+      "Z": 20,
+      "group": 2,
+      "period": 4,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_20"
+    },
+    "Sc": {
+      "symbol": "Sc",
+      "Z": 21,
+      "group": 3,
+      "period": 4,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_21"
+    },
+    "Ti": {
+      "symbol": "Ti",
+      "Z": 22,
+      "group": 4,
+      "period": 4,
+      "group_token": "GROUP_4",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_22"
+    },
+    "V": {
+      "symbol": "V",
+      "Z": 23,
+      "group": 5,
+      "period": 4,
+      "group_token": "GROUP_5",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_23"
+    },
+    "Cr": {
+      "symbol": "Cr",
+      "Z": 24,
+      "group": 6,
+      "period": 4,
+      "group_token": "GROUP_6",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_24"
+    },
+    "Mn": {
+      "symbol": "Mn",
+      "Z": 25,
+      "group": 7,
+      "period": 4,
+      "group_token": "GROUP_7",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_25"
+    },
+    "Fe": {
+      "symbol": "Fe",
+      "Z": 26,
+      "group": 8,
+      "period": 4,
+      "group_token": "GROUP_8",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_26"
+    },
+    "Co": {
+      "symbol": "Co",
+      "Z": 27,
+      "group": 9,
+      "period": 4,
+      "group_token": "GROUP_9",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_27"
+    },
+    "Ni": {
+      "symbol": "Ni",
+      "Z": 28,
+      "group": 10,
+      "period": 4,
+      "group_token": "GROUP_10",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_28"
+    },
+    "Cu": {
+      "symbol": "Cu",
+      "Z": 29,
+      "group": 11,
+      "period": 4,
+      "group_token": "GROUP_11",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_29"
+    },
+    "Zn": {
+      "symbol": "Zn",
+      "Z": 30,
+      "group": 12,
+      "period": 4,
+      "group_token": "GROUP_12",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_30"
+    },
+    "Ga": {
+      "symbol": "Ga",
+      "Z": 31,
+      "group": 13,
+      "period": 4,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_31"
+    },
+    "Ge": {
+      "symbol": "Ge",
+      "Z": 32,
+      "group": 14,
+      "period": 4,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_32"
+    },
+    "As": {
+      "symbol": "As",
+      "Z": 33,
+      "group": 15,
+      "period": 4,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_33"
+    },
+    "Se": {
+      "symbol": "Se",
+      "Z": 34,
+      "group": 16,
+      "period": 4,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_34"
+    },
+    "Br": {
+      "symbol": "Br",
+      "Z": 35,
+      "group": 17,
+      "period": 4,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_35"
+    },
+    "Kr": {
+      "symbol": "Kr",
+      "Z": 36,
+      "group": 18,
+      "period": 4,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_36"
+    },
+    "Rb": {
+      "symbol": "Rb",
+      "Z": 37,
+      "group": 1,
+      "period": 5,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_37"
+    },
+    "Sr": {
+      "symbol": "Sr",
+      "Z": 38,
+      "group": 2,
+      "period": 5,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_38"
+    },
+    "Y": {
+      "symbol": "Y",
+      "Z": 39,
+      "group": 3,
+      "period": 5,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_39"
+    },
+    "Zr": {
+      "symbol": "Zr",
+      "Z": 40,
+      "group": 4,
+      "period": 5,
+      "group_token": "GROUP_4",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_40"
+    },
+    "Nb": {
+      "symbol": "Nb",
+      "Z": 41,
+      "group": 5,
+      "period": 5,
+      "group_token": "GROUP_5",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_41"
+    },
+    "Mo": {
+      "symbol": "Mo",
+      "Z": 42,
+      "group": 6,
+      "period": 5,
+      "group_token": "GROUP_6",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_42"
+    },
+    "Tc": {
+      "symbol": "Tc",
+      "Z": 43,
+      "group": 7,
+      "period": 5,
+      "group_token": "GROUP_7",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_43"
+    },
+    "Ru": {
+      "symbol": "Ru",
+      "Z": 44,
+      "group": 8,
+      "period": 5,
+      "group_token": "GROUP_8",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_44"
+    },
+    "Rh": {
+      "symbol": "Rh",
+      "Z": 45,
+      "group": 9,
+      "period": 5,
+      "group_token": "GROUP_9",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_45"
+    },
+    "Pd": {
+      "symbol": "Pd",
+      "Z": 46,
+      "group": 10,
+      "period": 5,
+      "group_token": "GROUP_10",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_46"
+    },
+    "Ag": {
+      "symbol": "Ag",
+      "Z": 47,
+      "group": 11,
+      "period": 5,
+      "group_token": "GROUP_11",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_47"
+    },
+    "Cd": {
+      "symbol": "Cd",
+      "Z": 48,
+      "group": 12,
+      "period": 5,
+      "group_token": "GROUP_12",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_48"
+    },
+    "In": {
+      "symbol": "In",
+      "Z": 49,
+      "group": 13,
+      "period": 5,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_49"
+    },
+    "Sn": {
+      "symbol": "Sn",
+      "Z": 50,
+      "group": 14,
+      "period": 5,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_50"
+    },
+    "Sb": {
+      "symbol": "Sb",
+      "Z": 51,
+      "group": 15,
+      "period": 5,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_51"
+    },
+    "Te": {
+      "symbol": "Te",
+      "Z": 52,
+      "group": 16,
+      "period": 5,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_52"
+    },
+    "I": {
+      "symbol": "I",
+      "Z": 53,
+      "group": 17,
+      "period": 5,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_53"
+    },
+    "Xe": {
+      "symbol": "Xe",
+      "Z": 54,
+      "group": 18,
+      "period": 5,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_54"
+    },
+    "Cs": {
+      "symbol": "Cs",
+      "Z": 55,
+      "group": 1,
+      "period": 6,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_55"
+    },
+    "Ba": {
+      "symbol": "Ba",
+      "Z": 56,
+      "group": 2,
+      "period": 6,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_56"
+    },
+    "La": {
+      "symbol": "La",
+      "Z": 57,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_57"
+    },
+    "Ce": {
+      "symbol": "Ce",
+      "Z": 58,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_58"
+    },
+    "Pr": {
+      "symbol": "Pr",
+      "Z": 59,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_59"
+    },
+    "Nd": {
+      "symbol": "Nd",
+      "Z": 60,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_60"
+    },
+    "Pm": {
+      "symbol": "Pm",
+      "Z": 61,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_61"
+    },
+    "Sm": {
+      "symbol": "Sm",
+      "Z": 62,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_62"
+    },
+    "Eu": {
+      "symbol": "Eu",
+      "Z": 63,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_63"
+    },
+    "Gd": {
+      "symbol": "Gd",
+      "Z": 64,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_64"
+    },
+    "Tb": {
+      "symbol": "Tb",
+      "Z": 65,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_65"
+    },
+    "Dy": {
+      "symbol": "Dy",
+      "Z": 66,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_66"
+    },
+    "Ho": {
+      "symbol": "Ho",
+      "Z": 67,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_67"
+    },
+    "Er": {
+      "symbol": "Er",
+      "Z": 68,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_68"
+    },
+    "Tm": {
+      "symbol": "Tm",
+      "Z": 69,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_69"
+    },
+    "Yb": {
+      "symbol": "Yb",
+      "Z": 70,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_70"
+    },
+    "Lu": {
+      "symbol": "Lu",
+      "Z": 71,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_71"
+    },
+    "Hf": {
+      "symbol": "Hf",
+      "Z": 72,
+      "group": 4,
+      "period": 6,
+      "group_token": "GROUP_4",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_72"
+    },
+    "Ta": {
+      "symbol": "Ta",
+      "Z": 73,
+      "group": 5,
+      "period": 6,
+      "group_token": "GROUP_5",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_73"
+    },
+    "W": {
+      "symbol": "W",
+      "Z": 74,
+      "group": 6,
+      "period": 6,
+      "group_token": "GROUP_6",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_74"
+    },
+    "Re": {
+      "symbol": "Re",
+      "Z": 75,
+      "group": 7,
+      "period": 6,
+      "group_token": "GROUP_7",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_75"
+    },
+    "Os": {
+      "symbol": "Os",
+      "Z": 76,
+      "group": 8,
+      "period": 6,
+      "group_token": "GROUP_8",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_76"
+    },
+    "Ir": {
+      "symbol": "Ir",
+      "Z": 77,
+      "group": 9,
+      "period": 6,
+      "group_token": "GROUP_9",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_77"
+    },
+    "Pt": {
+      "symbol": "Pt",
+      "Z": 78,
+      "group": 10,
+      "period": 6,
+      "group_token": "GROUP_10",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_78"
+    },
+    "Au": {
+      "symbol": "Au",
+      "Z": 79,
+      "group": 11,
+      "period": 6,
+      "group_token": "GROUP_11",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_79"
+    },
+    "Hg": {
+      "symbol": "Hg",
+      "Z": 80,
+      "group": 12,
+      "period": 6,
+      "group_token": "GROUP_12",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_80"
+    },
+    "Tl": {
+      "symbol": "Tl",
+      "Z": 81,
+      "group": 13,
+      "period": 6,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_81"
+    },
+    "Pb": {
+      "symbol": "Pb",
+      "Z": 82,
+      "group": 14,
+      "period": 6,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_82"
+    },
+    "Bi": {
+      "symbol": "Bi",
+      "Z": 83,
+      "group": 15,
+      "period": 6,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_83"
+    },
+    "Po": {
+      "symbol": "Po",
+      "Z": 84,
+      "group": 16,
+      "period": 6,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_84"
+    },
+    "At": {
+      "symbol": "At",
+      "Z": 85,
+      "group": 17,
+      "period": 6,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_85"
+    },
+    "Rn": {
+      "symbol": "Rn",
+      "Z": 86,
+      "group": 18,
+      "period": 6,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_86"
+    },
+    "Fr": {
+      "symbol": "Fr",
+      "Z": 87,
+      "group": 1,
+      "period": 7,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_87"
+    },
+    "Ra": {
+      "symbol": "Ra",
+      "Z": 88,
+      "group": 2,
+      "period": 7,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_88"
+    },
+    "Ac": {
+      "symbol": "Ac",
+      "Z": 89,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_89"
+    },
+    "Th": {
+      "symbol": "Th",
+      "Z": 90,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_90"
+    },
+    "Pa": {
+      "symbol": "Pa",
+      "Z": 91,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_91"
+    },
+    "U": {
+      "symbol": "U",
+      "Z": 92,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_92"
+    },
+    "Np": {
+      "symbol": "Np",
+      "Z": 93,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_93"
+    },
+    "Pu": {
+      "symbol": "Pu",
+      "Z": 94,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_94"
+    },
+    "Am": {
+      "symbol": "Am",
+      "Z": 95,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_95"
+    },
+    "Cm": {
+      "symbol": "Cm",
+      "Z": 96,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_96"
+    },
+    "Bk": {
+      "symbol": "Bk",
+      "Z": 97,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_97"
+    },
+    "Cf": {
+      "symbol": "Cf",
+      "Z": 98,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_98"
+    },
+    "Es": {
+      "symbol": "Es",
+      "Z": 99,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_99"
+    },
+    "Fm": {
+      "symbol": "Fm",
+      "Z": 100,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_100"
+    },
+    "Md": {
+      "symbol": "Md",
+      "Z": 101,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_101"
+    },
+    "No": {
+      "symbol": "No",
+      "Z": 102,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_102"
+    },
+    "Lr": {
+      "symbol": "Lr",
+      "Z": 103,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_103"
+    },
+    "Rf": {
+      "symbol": "Rf",
+      "Z": 104,
+      "group": 4,
+      "period": 7,
+      "group_token": "GROUP_4",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_104"
+    },
+    "Db": {
+      "symbol": "Db",
+      "Z": 105,
+      "group": 5,
+      "period": 7,
+      "group_token": "GROUP_5",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_105"
+    },
+    "Sg": {
+      "symbol": "Sg",
+      "Z": 106,
+      "group": 6,
+      "period": 7,
+      "group_token": "GROUP_6",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_106"
+    },
+    "Bh": {
+      "symbol": "Bh",
+      "Z": 107,
+      "group": 7,
+      "period": 7,
+      "group_token": "GROUP_7",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_107"
+    },
+    "Hs": {
+      "symbol": "Hs",
+      "Z": 108,
+      "group": 8,
+      "period": 7,
+      "group_token": "GROUP_8",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_108"
+    },
+    "Mt": {
+      "symbol": "Mt",
+      "Z": 109,
+      "group": 9,
+      "period": 7,
+      "group_token": "GROUP_9",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_109"
+    },
+    "Ds": {
+      "symbol": "Ds",
+      "Z": 110,
+      "group": 10,
+      "period": 7,
+      "group_token": "GROUP_10",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_110"
+    },
+    "Rg": {
+      "symbol": "Rg",
+      "Z": 111,
+      "group": 11,
+      "period": 7,
+      "group_token": "GROUP_11",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_111"
+    },
+    "Cn": {
+      "symbol": "Cn",
+      "Z": 112,
+      "group": 12,
+      "period": 7,
+      "group_token": "GROUP_12",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_112"
+    },
+    "Nh": {
+      "symbol": "Nh",
+      "Z": 113,
+      "group": 13,
+      "period": 7,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_113"
+    },
+    "Fl": {
+      "symbol": "Fl",
+      "Z": 114,
+      "group": 14,
+      "period": 7,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_114"
+    },
+    "Mc": {
+      "symbol": "Mc",
+      "Z": 115,
+      "group": 15,
+      "period": 7,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_115"
+    },
+    "Lv": {
+      "symbol": "Lv",
+      "Z": 116,
+      "group": 16,
+      "period": 7,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_116"
+    },
+    "Ts": {
+      "symbol": "Ts",
+      "Z": 117,
+      "group": 17,
+      "period": 7,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_117"
+    },
+    "Og": {
+      "symbol": "Og",
+      "Z": 118,
+      "group": 18,
+      "period": 7,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_118"
+    }
+  },
+  "by_z_token": {
+    "Z_1": {
+      "symbol": "H",
+      "Z": 1,
+      "group": 1,
+      "period": 1,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_1",
+      "z_token": "Z_1"
+    },
+    "Z_2": {
+      "symbol": "He",
+      "Z": 2,
+      "group": 18,
+      "period": 1,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_1",
+      "z_token": "Z_2"
+    },
+    "Z_3": {
+      "symbol": "Li",
+      "Z": 3,
+      "group": 1,
+      "period": 2,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_3"
+    },
+    "Z_4": {
+      "symbol": "Be",
+      "Z": 4,
+      "group": 2,
+      "period": 2,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_4"
+    },
+    "Z_5": {
+      "symbol": "B",
+      "Z": 5,
+      "group": 13,
+      "period": 2,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_5"
+    },
+    "Z_6": {
+      "symbol": "C",
+      "Z": 6,
+      "group": 14,
+      "period": 2,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_6"
+    },
+    "Z_7": {
+      "symbol": "N",
+      "Z": 7,
+      "group": 15,
+      "period": 2,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_7"
+    },
+    "Z_8": {
+      "symbol": "O",
+      "Z": 8,
+      "group": 16,
+      "period": 2,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_8"
+    },
+    "Z_9": {
+      "symbol": "F",
+      "Z": 9,
+      "group": 17,
+      "period": 2,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_9"
+    },
+    "Z_10": {
+      "symbol": "Ne",
+      "Z": 10,
+      "group": 18,
+      "period": 2,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_2",
+      "z_token": "Z_10"
+    },
+    "Z_11": {
+      "symbol": "Na",
+      "Z": 11,
+      "group": 1,
+      "period": 3,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_11"
+    },
+    "Z_12": {
+      "symbol": "Mg",
+      "Z": 12,
+      "group": 2,
+      "period": 3,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_12"
+    },
+    "Z_13": {
+      "symbol": "Al",
+      "Z": 13,
+      "group": 13,
+      "period": 3,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_13"
+    },
+    "Z_14": {
+      "symbol": "Si",
+      "Z": 14,
+      "group": 14,
+      "period": 3,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_14"
+    },
+    "Z_15": {
+      "symbol": "P",
+      "Z": 15,
+      "group": 15,
+      "period": 3,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_15"
+    },
+    "Z_16": {
+      "symbol": "S",
+      "Z": 16,
+      "group": 16,
+      "period": 3,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_16"
+    },
+    "Z_17": {
+      "symbol": "Cl",
+      "Z": 17,
+      "group": 17,
+      "period": 3,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_17"
+    },
+    "Z_18": {
+      "symbol": "Ar",
+      "Z": 18,
+      "group": 18,
+      "period": 3,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_3",
+      "z_token": "Z_18"
+    },
+    "Z_19": {
+      "symbol": "K",
+      "Z": 19,
+      "group": 1,
+      "period": 4,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_19"
+    },
+    "Z_20": {
+      "symbol": "Ca",
+      "Z": 20,
+      "group": 2,
+      "period": 4,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_20"
+    },
+    "Z_21": {
+      "symbol": "Sc",
+      "Z": 21,
+      "group": 3,
+      "period": 4,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_21"
+    },
+    "Z_22": {
+      "symbol": "Ti",
+      "Z": 22,
+      "group": 4,
+      "period": 4,
+      "group_token": "GROUP_4",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_22"
+    },
+    "Z_23": {
+      "symbol": "V",
+      "Z": 23,
+      "group": 5,
+      "period": 4,
+      "group_token": "GROUP_5",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_23"
+    },
+    "Z_24": {
+      "symbol": "Cr",
+      "Z": 24,
+      "group": 6,
+      "period": 4,
+      "group_token": "GROUP_6",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_24"
+    },
+    "Z_25": {
+      "symbol": "Mn",
+      "Z": 25,
+      "group": 7,
+      "period": 4,
+      "group_token": "GROUP_7",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_25"
+    },
+    "Z_26": {
+      "symbol": "Fe",
+      "Z": 26,
+      "group": 8,
+      "period": 4,
+      "group_token": "GROUP_8",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_26"
+    },
+    "Z_27": {
+      "symbol": "Co",
+      "Z": 27,
+      "group": 9,
+      "period": 4,
+      "group_token": "GROUP_9",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_27"
+    },
+    "Z_28": {
+      "symbol": "Ni",
+      "Z": 28,
+      "group": 10,
+      "period": 4,
+      "group_token": "GROUP_10",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_28"
+    },
+    "Z_29": {
+      "symbol": "Cu",
+      "Z": 29,
+      "group": 11,
+      "period": 4,
+      "group_token": "GROUP_11",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_29"
+    },
+    "Z_30": {
+      "symbol": "Zn",
+      "Z": 30,
+      "group": 12,
+      "period": 4,
+      "group_token": "GROUP_12",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_30"
+    },
+    "Z_31": {
+      "symbol": "Ga",
+      "Z": 31,
+      "group": 13,
+      "period": 4,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_31"
+    },
+    "Z_32": {
+      "symbol": "Ge",
+      "Z": 32,
+      "group": 14,
+      "period": 4,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_32"
+    },
+    "Z_33": {
+      "symbol": "As",
+      "Z": 33,
+      "group": 15,
+      "period": 4,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_33"
+    },
+    "Z_34": {
+      "symbol": "Se",
+      "Z": 34,
+      "group": 16,
+      "period": 4,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_34"
+    },
+    "Z_35": {
+      "symbol": "Br",
+      "Z": 35,
+      "group": 17,
+      "period": 4,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_35"
+    },
+    "Z_36": {
+      "symbol": "Kr",
+      "Z": 36,
+      "group": 18,
+      "period": 4,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_4",
+      "z_token": "Z_36"
+    },
+    "Z_37": {
+      "symbol": "Rb",
+      "Z": 37,
+      "group": 1,
+      "period": 5,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_37"
+    },
+    "Z_38": {
+      "symbol": "Sr",
+      "Z": 38,
+      "group": 2,
+      "period": 5,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_38"
+    },
+    "Z_39": {
+      "symbol": "Y",
+      "Z": 39,
+      "group": 3,
+      "period": 5,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_39"
+    },
+    "Z_40": {
+      "symbol": "Zr",
+      "Z": 40,
+      "group": 4,
+      "period": 5,
+      "group_token": "GROUP_4",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_40"
+    },
+    "Z_41": {
+      "symbol": "Nb",
+      "Z": 41,
+      "group": 5,
+      "period": 5,
+      "group_token": "GROUP_5",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_41"
+    },
+    "Z_42": {
+      "symbol": "Mo",
+      "Z": 42,
+      "group": 6,
+      "period": 5,
+      "group_token": "GROUP_6",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_42"
+    },
+    "Z_43": {
+      "symbol": "Tc",
+      "Z": 43,
+      "group": 7,
+      "period": 5,
+      "group_token": "GROUP_7",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_43"
+    },
+    "Z_44": {
+      "symbol": "Ru",
+      "Z": 44,
+      "group": 8,
+      "period": 5,
+      "group_token": "GROUP_8",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_44"
+    },
+    "Z_45": {
+      "symbol": "Rh",
+      "Z": 45,
+      "group": 9,
+      "period": 5,
+      "group_token": "GROUP_9",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_45"
+    },
+    "Z_46": {
+      "symbol": "Pd",
+      "Z": 46,
+      "group": 10,
+      "period": 5,
+      "group_token": "GROUP_10",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_46"
+    },
+    "Z_47": {
+      "symbol": "Ag",
+      "Z": 47,
+      "group": 11,
+      "period": 5,
+      "group_token": "GROUP_11",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_47"
+    },
+    "Z_48": {
+      "symbol": "Cd",
+      "Z": 48,
+      "group": 12,
+      "period": 5,
+      "group_token": "GROUP_12",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_48"
+    },
+    "Z_49": {
+      "symbol": "In",
+      "Z": 49,
+      "group": 13,
+      "period": 5,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_49"
+    },
+    "Z_50": {
+      "symbol": "Sn",
+      "Z": 50,
+      "group": 14,
+      "period": 5,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_50"
+    },
+    "Z_51": {
+      "symbol": "Sb",
+      "Z": 51,
+      "group": 15,
+      "period": 5,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_51"
+    },
+    "Z_52": {
+      "symbol": "Te",
+      "Z": 52,
+      "group": 16,
+      "period": 5,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_52"
+    },
+    "Z_53": {
+      "symbol": "I",
+      "Z": 53,
+      "group": 17,
+      "period": 5,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_53"
+    },
+    "Z_54": {
+      "symbol": "Xe",
+      "Z": 54,
+      "group": 18,
+      "period": 5,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_5",
+      "z_token": "Z_54"
+    },
+    "Z_55": {
+      "symbol": "Cs",
+      "Z": 55,
+      "group": 1,
+      "period": 6,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_55"
+    },
+    "Z_56": {
+      "symbol": "Ba",
+      "Z": 56,
+      "group": 2,
+      "period": 6,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_56"
+    },
+    "Z_57": {
+      "symbol": "La",
+      "Z": 57,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_57"
+    },
+    "Z_58": {
+      "symbol": "Ce",
+      "Z": 58,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_58"
+    },
+    "Z_59": {
+      "symbol": "Pr",
+      "Z": 59,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_59"
+    },
+    "Z_60": {
+      "symbol": "Nd",
+      "Z": 60,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_60"
+    },
+    "Z_61": {
+      "symbol": "Pm",
+      "Z": 61,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_61"
+    },
+    "Z_62": {
+      "symbol": "Sm",
+      "Z": 62,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_62"
+    },
+    "Z_63": {
+      "symbol": "Eu",
+      "Z": 63,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_63"
+    },
+    "Z_64": {
+      "symbol": "Gd",
+      "Z": 64,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_64"
+    },
+    "Z_65": {
+      "symbol": "Tb",
+      "Z": 65,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_65"
+    },
+    "Z_66": {
+      "symbol": "Dy",
+      "Z": 66,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_66"
+    },
+    "Z_67": {
+      "symbol": "Ho",
+      "Z": 67,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_67"
+    },
+    "Z_68": {
+      "symbol": "Er",
+      "Z": 68,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_68"
+    },
+    "Z_69": {
+      "symbol": "Tm",
+      "Z": 69,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_69"
+    },
+    "Z_70": {
+      "symbol": "Yb",
+      "Z": 70,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_70"
+    },
+    "Z_71": {
+      "symbol": "Lu",
+      "Z": 71,
+      "group": 3,
+      "period": 6,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_71"
+    },
+    "Z_72": {
+      "symbol": "Hf",
+      "Z": 72,
+      "group": 4,
+      "period": 6,
+      "group_token": "GROUP_4",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_72"
+    },
+    "Z_73": {
+      "symbol": "Ta",
+      "Z": 73,
+      "group": 5,
+      "period": 6,
+      "group_token": "GROUP_5",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_73"
+    },
+    "Z_74": {
+      "symbol": "W",
+      "Z": 74,
+      "group": 6,
+      "period": 6,
+      "group_token": "GROUP_6",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_74"
+    },
+    "Z_75": {
+      "symbol": "Re",
+      "Z": 75,
+      "group": 7,
+      "period": 6,
+      "group_token": "GROUP_7",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_75"
+    },
+    "Z_76": {
+      "symbol": "Os",
+      "Z": 76,
+      "group": 8,
+      "period": 6,
+      "group_token": "GROUP_8",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_76"
+    },
+    "Z_77": {
+      "symbol": "Ir",
+      "Z": 77,
+      "group": 9,
+      "period": 6,
+      "group_token": "GROUP_9",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_77"
+    },
+    "Z_78": {
+      "symbol": "Pt",
+      "Z": 78,
+      "group": 10,
+      "period": 6,
+      "group_token": "GROUP_10",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_78"
+    },
+    "Z_79": {
+      "symbol": "Au",
+      "Z": 79,
+      "group": 11,
+      "period": 6,
+      "group_token": "GROUP_11",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_79"
+    },
+    "Z_80": {
+      "symbol": "Hg",
+      "Z": 80,
+      "group": 12,
+      "period": 6,
+      "group_token": "GROUP_12",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_80"
+    },
+    "Z_81": {
+      "symbol": "Tl",
+      "Z": 81,
+      "group": 13,
+      "period": 6,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_81"
+    },
+    "Z_82": {
+      "symbol": "Pb",
+      "Z": 82,
+      "group": 14,
+      "period": 6,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_82"
+    },
+    "Z_83": {
+      "symbol": "Bi",
+      "Z": 83,
+      "group": 15,
+      "period": 6,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_83"
+    },
+    "Z_84": {
+      "symbol": "Po",
+      "Z": 84,
+      "group": 16,
+      "period": 6,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_84"
+    },
+    "Z_85": {
+      "symbol": "At",
+      "Z": 85,
+      "group": 17,
+      "period": 6,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_85"
+    },
+    "Z_86": {
+      "symbol": "Rn",
+      "Z": 86,
+      "group": 18,
+      "period": 6,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_6",
+      "z_token": "Z_86"
+    },
+    "Z_87": {
+      "symbol": "Fr",
+      "Z": 87,
+      "group": 1,
+      "period": 7,
+      "group_token": "GROUP_1",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_87"
+    },
+    "Z_88": {
+      "symbol": "Ra",
+      "Z": 88,
+      "group": 2,
+      "period": 7,
+      "group_token": "GROUP_2",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_88"
+    },
+    "Z_89": {
+      "symbol": "Ac",
+      "Z": 89,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_89"
+    },
+    "Z_90": {
+      "symbol": "Th",
+      "Z": 90,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_90"
+    },
+    "Z_91": {
+      "symbol": "Pa",
+      "Z": 91,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_91"
+    },
+    "Z_92": {
+      "symbol": "U",
+      "Z": 92,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_92"
+    },
+    "Z_93": {
+      "symbol": "Np",
+      "Z": 93,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_93"
+    },
+    "Z_94": {
+      "symbol": "Pu",
+      "Z": 94,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_94"
+    },
+    "Z_95": {
+      "symbol": "Am",
+      "Z": 95,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_95"
+    },
+    "Z_96": {
+      "symbol": "Cm",
+      "Z": 96,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_96"
+    },
+    "Z_97": {
+      "symbol": "Bk",
+      "Z": 97,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_97"
+    },
+    "Z_98": {
+      "symbol": "Cf",
+      "Z": 98,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_98"
+    },
+    "Z_99": {
+      "symbol": "Es",
+      "Z": 99,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_99"
+    },
+    "Z_100": {
+      "symbol": "Fm",
+      "Z": 100,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_100"
+    },
+    "Z_101": {
+      "symbol": "Md",
+      "Z": 101,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_101"
+    },
+    "Z_102": {
+      "symbol": "No",
+      "Z": 102,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_102"
+    },
+    "Z_103": {
+      "symbol": "Lr",
+      "Z": 103,
+      "group": 3,
+      "period": 7,
+      "group_token": "GROUP_3",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_103"
+    },
+    "Z_104": {
+      "symbol": "Rf",
+      "Z": 104,
+      "group": 4,
+      "period": 7,
+      "group_token": "GROUP_4",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_104"
+    },
+    "Z_105": {
+      "symbol": "Db",
+      "Z": 105,
+      "group": 5,
+      "period": 7,
+      "group_token": "GROUP_5",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_105"
+    },
+    "Z_106": {
+      "symbol": "Sg",
+      "Z": 106,
+      "group": 6,
+      "period": 7,
+      "group_token": "GROUP_6",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_106"
+    },
+    "Z_107": {
+      "symbol": "Bh",
+      "Z": 107,
+      "group": 7,
+      "period": 7,
+      "group_token": "GROUP_7",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_107"
+    },
+    "Z_108": {
+      "symbol": "Hs",
+      "Z": 108,
+      "group": 8,
+      "period": 7,
+      "group_token": "GROUP_8",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_108"
+    },
+    "Z_109": {
+      "symbol": "Mt",
+      "Z": 109,
+      "group": 9,
+      "period": 7,
+      "group_token": "GROUP_9",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_109"
+    },
+    "Z_110": {
+      "symbol": "Ds",
+      "Z": 110,
+      "group": 10,
+      "period": 7,
+      "group_token": "GROUP_10",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_110"
+    },
+    "Z_111": {
+      "symbol": "Rg",
+      "Z": 111,
+      "group": 11,
+      "period": 7,
+      "group_token": "GROUP_11",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_111"
+    },
+    "Z_112": {
+      "symbol": "Cn",
+      "Z": 112,
+      "group": 12,
+      "period": 7,
+      "group_token": "GROUP_12",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_112"
+    },
+    "Z_113": {
+      "symbol": "Nh",
+      "Z": 113,
+      "group": 13,
+      "period": 7,
+      "group_token": "GROUP_13",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_113"
+    },
+    "Z_114": {
+      "symbol": "Fl",
+      "Z": 114,
+      "group": 14,
+      "period": 7,
+      "group_token": "GROUP_14",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_114"
+    },
+    "Z_115": {
+      "symbol": "Mc",
+      "Z": 115,
+      "group": 15,
+      "period": 7,
+      "group_token": "GROUP_15",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_115"
+    },
+    "Z_116": {
+      "symbol": "Lv",
+      "Z": 116,
+      "group": 16,
+      "period": 7,
+      "group_token": "GROUP_16",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_116"
+    },
+    "Z_117": {
+      "symbol": "Ts",
+      "Z": 117,
+      "group": 17,
+      "period": 7,
+      "group_token": "GROUP_17",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_117"
+    },
+    "Z_118": {
+      "symbol": "Og",
+      "Z": 118,
+      "group": 18,
+      "period": 7,
+      "group_token": "GROUP_18",
+      "period_token": "PERIOD_7",
+      "z_token": "Z_118"
+    }
+  }
+}

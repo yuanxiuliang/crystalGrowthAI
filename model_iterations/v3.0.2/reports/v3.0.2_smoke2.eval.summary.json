@@ -1,0 +1,20 @@
+{
+  "run_name": "v3.0.2_smoke2",
+  "checkpoint": "model_iterations/v3.0.2/models/v3.0.2_smoke2.best.pth",
+  "val_jsonl": "/tmp/v301_val_3.jsonl",
+  "device": "cpu",
+  "beam_size": 20,
+  "num_return_sequences": 3,
+  "n_samples": 3,
+  "n_no_prediction": 0,
+  "method_accuracy_top1": 0.3333333333333333,
+  "raw_set_precision_top1": 0.8333333333333334,
+  "raw_set_recall_top1": 0.3333333333333333,
+  "raw_set_f1_top1": 0.4666666666666666,
+  "adtv_set_precision_top1": 0.0,
+  "adtv_set_recall_top1": 0.0,
+  "adtv_set_f1_top1": 0.0,
+  "route_exact_match_top1": 0.0,
+  "route_hit_top3": 0.0,
+  "valid_unique_routes_top3_mean": 3.0
+}

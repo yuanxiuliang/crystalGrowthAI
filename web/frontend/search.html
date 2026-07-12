@@ -1,0 +1,145 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="search.title">Crystal AI Database</title>
+    <link rel="stylesheet" href="/static/style.css?v=20260506-5" />
+  </head>
+  <body>
+    <nav class="global-nav" aria-label="Primary navigation">
+      <div class="global-nav-inner">
+        <a class="logo-text" href="/" data-i18n="nav.logo">AI for Crystal</a>
+        <div class="nav-links" id="nav-links">
+          <a class="nav-link" href="/" data-i18n="nav.home">Home</a>
+          <a class="nav-link" href="/predictor" data-i18n="nav.model">Model</a>
+          <a class="nav-link nav-link-active" href="/search" data-i18n="nav.database">Database</a>
+          <a class="nav-link" href="/blog" data-i18n="nav.blog">Blog</a>
+          <a class="nav-link" href="/contact" data-i18n="nav.contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button class="lang-toggle" id="lang-toggle" type="button">中文</button>
+          <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-controls="nav-links"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+            data-i18n-aria-label="nav.menuAria"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="page">
+      <header class="header">
+        <h1 class="header-title-paragraph" data-i18n-html="search.h1">
+          Data are sourced from <span class="metric-highlight">10,000+</span> records extracted from
+          <span class="metric-highlight">150,000+</span> journal papers and continue to grow. We expect to
+          reach <span class="metric-highlight">50,000+</span> records from
+          <span class="metric-highlight">1,500,000+</span> journal papers, and every record is traceable to
+          source literature.
+        </h1>
+      </header>
+
+      <main class="content content-single search-content">
+        <section class="search-filter-card">
+          <h2 data-i18n="search.filterTitle">Element Filter</h2>
+          <div id="periodic-panel" class="periodic-panel">
+            <div class="periodic-shell">
+              <div class="search-filter-bar periodic-controls">
+                <button
+                  id="pt-toggle-btn"
+                  class="search-icon-btn"
+                  type="button"
+                  aria-expanded="true"
+                  aria-label="Toggle periodic table"
+                  data-i18n-aria-label="search.toggleTableAria"
+                >
+                  ◰
+                </button>
+                <input
+                  id="element-pattern-input"
+                  class="search-pattern-input"
+                  type="text"
+                  placeholder="e.g. Cu-Ni-*"
+                  data-i18n-placeholder="search.patternPlaceholder"
+                  autocomplete="off"
+                />
+                <button id="search-filter-btn" class="search-filter-btn" type="button" data-i18n="search.filterBtn">
+                  Filter
+                </button>
+              </div>
+              <p class="search-help periodic-help" data-i18n="search.inputHelp">
+                Pattern example: Cu-O-Ba or Cu-Ni-*
+              </p>
+              <div id="periodic-body" class="periodic-body">
+                <div id="periodic-table" class="periodic-table"></div>
+                <p id="search-result-count" class="search-result-count search-result-count-below" data-i18n="search.idleHint">
+                  Set element pattern and click Filter.
+                </p>
+              </div>
+            </div>
+          </div>
+          <p id="search-error" class="search-error" role="alert" aria-live="polite"></p>
+        </section>
+
+        <section class="search-result-card">
+          <div class="search-result-head">
+            <h2 data-i18n="search.resultTitle">Materials</h2>
+          </div>
+
+          <div class="search-table-wrap">
+            <table class="search-table" id="search-table">
+              <thead>
+                <tr>
+                  <th><button class="sort-btn" type="button" data-sort-key="formula" data-i18n="search.col.formula">formula</button></th>
+                  <th><button class="sort-btn" type="button" data-sort-key="spaceGroup" data-i18n="search.col.spaceGroup">space group</button></th>
+                  <th><button class="sort-btn" type="button" data-sort-key="method" data-i18n="search.col.method">method</button></th>
+                  <th><button class="sort-btn" type="button" data-sort-key="additive" data-i18n="search.col.additive">additive</button></th>
+                  <th><button class="sort-btn" type="button" data-sort-key="highTemp" data-i18n="search.col.highTemp">high temp</button></th>
+                  <th><button class="sort-btn" type="button" data-sort-key="lowTemp" data-i18n="search.col.lowTemp">low temp</button></th>
+                  <th><button class="sort-btn" type="button" data-sort-key="completeness" data-i18n="search.col.completeness">completeness</button></th>
+                  <th><button class="sort-btn" type="button" data-sort-key="refCount" data-i18n="search.col.refCount">reference count</button></th>
+                </tr>
+              </thead>
+              <tbody id="search-table-body">
+                <tr>
+                  <td class="search-empty" colspan="8" data-i18n="search.idleHint">
+                    Set element pattern and click Filter.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div id="search-pager" class="search-pager" hidden>
+            <button id="search-prev-btn" class="search-page-btn" type="button" data-i18n="search.prev">Prev</button>
+            <span id="search-page-info" class="search-page-info"></span>
+            <button id="search-next-btn" class="search-page-btn" type="button" data-i18n="search.next">Next</button>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <p data-i18n-html="footer.note">
+            Note: this is a demonstration using a dummy-trained model. Predictions are for
+            illustration only and are <strong>not</strong> experimental recommendations.
+          </p>
+          <p class="maintainer">
+            <span data-i18n="footer.maintained">Maintained by</span>
+            <strong>X XX</strong>
+            (<a href="mailto:yuanxiuliang8@outlook.com">yuanxiuliang8@outlook.com</a>)
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="/static/i18n.js?v=20260506-7"></script>
+    <script src="/static/search.js?v=20260430-6"></script>
+  </body>
+</html>

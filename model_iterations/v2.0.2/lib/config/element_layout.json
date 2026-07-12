@@ -1,0 +1,3205 @@
+{
+  "layout_name": "period_group_semantic_with_f_block_interval_v2",
+  "coordinate_system": {
+    "x_axis": "chemical horizontal position; main-table elements use group index, lanthanides/actinides are spread in [3,4)",
+    "y_axis": "chemical period",
+    "notes": [
+      "for non-f-block elements: x = group, y = period",
+      "lanthanides La..Lu use y = 6 and x = 3 + i/15 for i in 0..14",
+      "actinides Ac..Lr use y = 7 and x = 3 + i/15 for i in 0..14",
+      "this layout preserves period semantics while keeping unique coordinates for all 118 elements"
+    ]
+  },
+  "records": [
+    {
+      "element_id": 1,
+      "symbol": "H",
+      "Z": 1,
+      "group": 1,
+      "period": 1,
+      "x": 1.0,
+      "y": 1.0
+    },
+    {
+      "element_id": 2,
+      "symbol": "He",
+      "Z": 2,
+      "group": 18,
+      "period": 1,
+      "x": 18.0,
+      "y": 1.0
+    },
+    {
+      "element_id": 3,
+      "symbol": "Li",
+      "Z": 3,
+      "group": 1,
+      "period": 2,
+      "x": 1.0,
+      "y": 2.0
+    },
+    {
+      "element_id": 4,
+      "symbol": "Be",
+      "Z": 4,
+      "group": 2,
+      "period": 2,
+      "x": 2.0,
+      "y": 2.0
+    },
+    {
+      "element_id": 5,
+      "symbol": "B",
+      "Z": 5,
+      "group": 13,
+      "period": 2,
+      "x": 13.0,
+      "y": 2.0
+    },
+    {
+      "element_id": 6,
+      "symbol": "C",
+      "Z": 6,
+      "group": 14,
+      "period": 2,
+      "x": 14.0,
+      "y": 2.0
+    },
+    {
+      "element_id": 7,
+      "symbol": "N",
+      "Z": 7,
+      "group": 15,
+      "period": 2,
+      "x": 15.0,
+      "y": 2.0
+    },
+    {
+      "element_id": 8,
+      "symbol": "O",
+      "Z": 8,
+      "group": 16,
+      "period": 2,
+      "x": 16.0,
+      "y": 2.0
+    },
+    {
+      "element_id": 9,
+      "symbol": "F",
+      "Z": 9,
+      "group": 17,
+      "period": 2,
+      "x": 17.0,
+      "y": 2.0
+    },
+    {
+      "element_id": 10,
+      "symbol": "Ne",
+      "Z": 10,
+      "group": 18,
+      "period": 2,
+      "x": 18.0,
+      "y": 2.0
+    },
+    {
+      "element_id": 11,
+      "symbol": "Na",
+      "Z": 11,
+      "group": 1,
+      "period": 3,
+      "x": 1.0,
+      "y": 3.0
+    },
+    {
+      "element_id": 12,
+      "symbol": "Mg",
+      "Z": 12,
+      "group": 2,
+      "period": 3,
+      "x": 2.0,
+      "y": 3.0
+    },
+    {
+      "element_id": 13,
+      "symbol": "Al",
+      "Z": 13,
+      "group": 13,
+      "period": 3,
+      "x": 13.0,
+      "y": 3.0
+    },
+    {
+      "element_id": 14,
+      "symbol": "Si",
+      "Z": 14,
+      "group": 14,
+      "period": 3,
+      "x": 14.0,
+      "y": 3.0
+    },
+    {
+      "element_id": 15,
+      "symbol": "P",
+      "Z": 15,
+      "group": 15,
+      "period": 3,
+      "x": 15.0,
+      "y": 3.0
+    },
+    {
+      "element_id": 16,
+      "symbol": "S",
+      "Z": 16,
+      "group": 16,
+      "period": 3,
+      "x": 16.0,
+      "y": 3.0
+    },
+    {
+      "element_id": 17,
+      "symbol": "Cl",
+      "Z": 17,
+      "group": 17,
+      "period": 3,
+      "x": 17.0,
+      "y": 3.0
+    },
+    {
+      "element_id": 18,
+      "symbol": "Ar",
+      "Z": 18,
+      "group": 18,
+      "period": 3,
+      "x": 18.0,
+      "y": 3.0
+    },
+    {
+      "element_id": 19,
+      "symbol": "K",
+      "Z": 19,
+      "group": 1,
+      "period": 4,
+      "x": 1.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 20,
+      "symbol": "Ca",
+      "Z": 20,
+      "group": 2,
+      "period": 4,
+      "x": 2.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 21,
+      "symbol": "Sc",
+      "Z": 21,
+      "group": 3,
+      "period": 4,
+      "x": 3.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 22,
+      "symbol": "Ti",
+      "Z": 22,
+      "group": 4,
+      "period": 4,
+      "x": 4.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 23,
+      "symbol": "V",
+      "Z": 23,
+      "group": 5,
+      "period": 4,
+      "x": 5.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 24,
+      "symbol": "Cr",
+      "Z": 24,
+      "group": 6,
+      "period": 4,
+      "x": 6.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 25,
+      "symbol": "Mn",
+      "Z": 25,
+      "group": 7,
+      "period": 4,
+      "x": 7.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 26,
+      "symbol": "Fe",
+      "Z": 26,
+      "group": 8,
+      "period": 4,
+      "x": 8.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 27,
+      "symbol": "Co",
+      "Z": 27,
+      "group": 9,
+      "period": 4,
+      "x": 9.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 28,
+      "symbol": "Ni",
+      "Z": 28,
+      "group": 10,
+      "period": 4,
+      "x": 10.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 29,
+      "symbol": "Cu",
+      "Z": 29,
+      "group": 11,
+      "period": 4,
+      "x": 11.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 30,
+      "symbol": "Zn",
+      "Z": 30,
+      "group": 12,
+      "period": 4,
+      "x": 12.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 31,
+      "symbol": "Ga",
+      "Z": 31,
+      "group": 13,
+      "period": 4,
+      "x": 13.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 32,
+      "symbol": "Ge",
+      "Z": 32,
+      "group": 14,
+      "period": 4,
+      "x": 14.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 33,
+      "symbol": "As",
+      "Z": 33,
+      "group": 15,
+      "period": 4,
+      "x": 15.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 34,
+      "symbol": "Se",
+      "Z": 34,
+      "group": 16,
+      "period": 4,
+      "x": 16.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 35,
+      "symbol": "Br",
+      "Z": 35,
+      "group": 17,
+      "period": 4,
+      "x": 17.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 36,
+      "symbol": "Kr",
+      "Z": 36,
+      "group": 18,
+      "period": 4,
+      "x": 18.0,
+      "y": 4.0
+    },
+    {
+      "element_id": 37,
+      "symbol": "Rb",
+      "Z": 37,
+      "group": 1,
+      "period": 5,
+      "x": 1.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 38,
+      "symbol": "Sr",
+      "Z": 38,
+      "group": 2,
+      "period": 5,
+      "x": 2.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 39,
+      "symbol": "Y",
+      "Z": 39,
+      "group": 3,
+      "period": 5,
+      "x": 3.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 40,
+      "symbol": "Zr",
+      "Z": 40,
+      "group": 4,
+      "period": 5,
+      "x": 4.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 41,
+      "symbol": "Nb",
+      "Z": 41,
+      "group": 5,
+      "period": 5,
+      "x": 5.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 42,
+      "symbol": "Mo",
+      "Z": 42,
+      "group": 6,
+      "period": 5,
+      "x": 6.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 43,
+      "symbol": "Tc",
+      "Z": 43,
+      "group": 7,
+      "period": 5,
+      "x": 7.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 44,
+      "symbol": "Ru",
+      "Z": 44,
+      "group": 8,
+      "period": 5,
+      "x": 8.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 45,
+      "symbol": "Rh",
+      "Z": 45,
+      "group": 9,
+      "period": 5,
+      "x": 9.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 46,
+      "symbol": "Pd",
+      "Z": 46,
+      "group": 10,
+      "period": 5,
+      "x": 10.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 47,
+      "symbol": "Ag",
+      "Z": 47,
+      "group": 11,
+      "period": 5,
+      "x": 11.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 48,
+      "symbol": "Cd",
+      "Z": 48,
+      "group": 12,
+      "period": 5,
+      "x": 12.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 49,
+      "symbol": "In",
+      "Z": 49,
+      "group": 13,
+      "period": 5,
+      "x": 13.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 50,
+      "symbol": "Sn",
+      "Z": 50,
+      "group": 14,
+      "period": 5,
+      "x": 14.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 51,
+      "symbol": "Sb",
+      "Z": 51,
+      "group": 15,
+      "period": 5,
+      "x": 15.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 52,
+      "symbol": "Te",
+      "Z": 52,
+      "group": 16,
+      "period": 5,
+      "x": 16.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 53,
+      "symbol": "I",
+      "Z": 53,
+      "group": 17,
+      "period": 5,
+      "x": 17.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 54,
+      "symbol": "Xe",
+      "Z": 54,
+      "group": 18,
+      "period": 5,
+      "x": 18.0,
+      "y": 5.0
+    },
+    {
+      "element_id": 55,
+      "symbol": "Cs",
+      "Z": 55,
+      "group": 1,
+      "period": 6,
+      "x": 1.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 56,
+      "symbol": "Ba",
+      "Z": 56,
+      "group": 2,
+      "period": 6,
+      "x": 2.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 57,
+      "symbol": "La",
+      "Z": 57,
+      "group": 3,
+      "period": 6,
+      "x": 3.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 58,
+      "symbol": "Ce",
+      "Z": 58,
+      "group": 3,
+      "period": 6,
+      "x": 3.066667,
+      "y": 6.0
+    },
+    {
+      "element_id": 59,
+      "symbol": "Pr",
+      "Z": 59,
+      "group": 3,
+      "period": 6,
+      "x": 3.133333,
+      "y": 6.0
+    },
+    {
+      "element_id": 60,
+      "symbol": "Nd",
+      "Z": 60,
+      "group": 3,
+      "period": 6,
+      "x": 3.2,
+      "y": 6.0
+    },
+    {
+      "element_id": 61,
+      "symbol": "Pm",
+      "Z": 61,
+      "group": 3,
+      "period": 6,
+      "x": 3.266667,
+      "y": 6.0
+    },
+    {
+      "element_id": 62,
+      "symbol": "Sm",
+      "Z": 62,
+      "group": 3,
+      "period": 6,
+      "x": 3.333333,
+      "y": 6.0
+    },
+    {
+      "element_id": 63,
+      "symbol": "Eu",
+      "Z": 63,
+      "group": 3,
+      "period": 6,
+      "x": 3.4,
+      "y": 6.0
+    },
+    {
+      "element_id": 64,
+      "symbol": "Gd",
+      "Z": 64,
+      "group": 3,
+      "period": 6,
+      "x": 3.466667,
+      "y": 6.0
+    },
+    {
+      "element_id": 65,
+      "symbol": "Tb",
+      "Z": 65,
+      "group": 3,
+      "period": 6,
+      "x": 3.533333,
+      "y": 6.0
+    },
+    {
+      "element_id": 66,
+      "symbol": "Dy",
+      "Z": 66,
+      "group": 3,
+      "period": 6,
+      "x": 3.6,
+      "y": 6.0
+    },
+    {
+      "element_id": 67,
+      "symbol": "Ho",
+      "Z": 67,
+      "group": 3,
+      "period": 6,
+      "x": 3.666667,
+      "y": 6.0
+    },
+    {
+      "element_id": 68,
+      "symbol": "Er",
+      "Z": 68,
+      "group": 3,
+      "period": 6,
+      "x": 3.733333,
+      "y": 6.0
+    },
+    {
+      "element_id": 69,
+      "symbol": "Tm",
+      "Z": 69,
+      "group": 3,
+      "period": 6,
+      "x": 3.8,
+      "y": 6.0
+    },
+    {
+      "element_id": 70,
+      "symbol": "Yb",
+      "Z": 70,
+      "group": 3,
+      "period": 6,
+      "x": 3.866667,
+      "y": 6.0
+    },
+    {
+      "element_id": 71,
+      "symbol": "Lu",
+      "Z": 71,
+      "group": 3,
+      "period": 6,
+      "x": 3.933333,
+      "y": 6.0
+    },
+    {
+      "element_id": 72,
+      "symbol": "Hf",
+      "Z": 72,
+      "group": 4,
+      "period": 6,
+      "x": 4.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 73,
+      "symbol": "Ta",
+      "Z": 73,
+      "group": 5,
+      "period": 6,
+      "x": 5.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 74,
+      "symbol": "W",
+      "Z": 74,
+      "group": 6,
+      "period": 6,
+      "x": 6.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 75,
+      "symbol": "Re",
+      "Z": 75,
+      "group": 7,
+      "period": 6,
+      "x": 7.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 76,
+      "symbol": "Os",
+      "Z": 76,
+      "group": 8,
+      "period": 6,
+      "x": 8.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 77,
+      "symbol": "Ir",
+      "Z": 77,
+      "group": 9,
+      "period": 6,
+      "x": 9.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 78,
+      "symbol": "Pt",
+      "Z": 78,
+      "group": 10,
+      "period": 6,
+      "x": 10.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 79,
+      "symbol": "Au",
+      "Z": 79,
+      "group": 11,
+      "period": 6,
+      "x": 11.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 80,
+      "symbol": "Hg",
+      "Z": 80,
+      "group": 12,
+      "period": 6,
+      "x": 12.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 81,
+      "symbol": "Tl",
+      "Z": 81,
+      "group": 13,
+      "period": 6,
+      "x": 13.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 82,
+      "symbol": "Pb",
+      "Z": 82,
+      "group": 14,
+      "period": 6,
+      "x": 14.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 83,
+      "symbol": "Bi",
+      "Z": 83,
+      "group": 15,
+      "period": 6,
+      "x": 15.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 84,
+      "symbol": "Po",
+      "Z": 84,
+      "group": 16,
+      "period": 6,
+      "x": 16.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 85,
+      "symbol": "At",
+      "Z": 85,
+      "group": 17,
+      "period": 6,
+      "x": 17.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 86,
+      "symbol": "Rn",
+      "Z": 86,
+      "group": 18,
+      "period": 6,
+      "x": 18.0,
+      "y": 6.0
+    },
+    {
+      "element_id": 87,
+      "symbol": "Fr",
+      "Z": 87,
+      "group": 1,
+      "period": 7,
+      "x": 1.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 88,
+      "symbol": "Ra",
+      "Z": 88,
+      "group": 2,
+      "period": 7,
+      "x": 2.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 89,
+      "symbol": "Ac",
+      "Z": 89,
+      "group": 3,
+      "period": 7,
+      "x": 3.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 90,
+      "symbol": "Th",
+      "Z": 90,
+      "group": 3,
+      "period": 7,
+      "x": 3.066667,
+      "y": 7.0
+    },
+    {
+      "element_id": 91,
+      "symbol": "Pa",
+      "Z": 91,
+      "group": 3,
+      "period": 7,
+      "x": 3.133333,
+      "y": 7.0
+    },
+    {
+      "element_id": 92,
+      "symbol": "U",
+      "Z": 92,
+      "group": 3,
+      "period": 7,
+      "x": 3.2,
+      "y": 7.0
+    },
+    {
+      "element_id": 93,
+      "symbol": "Np",
+      "Z": 93,
+      "group": 3,
+      "period": 7,
+      "x": 3.266667,
+      "y": 7.0
+    },
+    {
+      "element_id": 94,
+      "symbol": "Pu",
+      "Z": 94,
+      "group": 3,
+      "period": 7,
+      "x": 3.333333,
+      "y": 7.0
+    },
+    {
+      "element_id": 95,
+      "symbol": "Am",
+      "Z": 95,
+      "group": 3,
+      "period": 7,
+      "x": 3.4,
+      "y": 7.0
+    },
+    {
+      "element_id": 96,
+      "symbol": "Cm",
+      "Z": 96,
+      "group": 3,
+      "period": 7,
+      "x": 3.466667,
+      "y": 7.0
+    },
+    {
+      "element_id": 97,
+      "symbol": "Bk",
+      "Z": 97,
+      "group": 3,
+      "period": 7,
+      "x": 3.533333,
+      "y": 7.0
+    },
+    {
+      "element_id": 98,
+      "symbol": "Cf",
+      "Z": 98,
+      "group": 3,
+      "period": 7,
+      "x": 3.6,
+      "y": 7.0
+    },
+    {
+      "element_id": 99,
+      "symbol": "Es",
+      "Z": 99,
+      "group": 3,
+      "period": 7,
+      "x": 3.666667,
+      "y": 7.0
+    },
+    {
+      "element_id": 100,
+      "symbol": "Fm",
+      "Z": 100,
+      "group": 3,
+      "period": 7,
+      "x": 3.733333,
+      "y": 7.0
+    },
+    {
+      "element_id": 101,
+      "symbol": "Md",
+      "Z": 101,
+      "group": 3,
+      "period": 7,
+      "x": 3.8,
+      "y": 7.0
+    },
+    {
+      "element_id": 102,
+      "symbol": "No",
+      "Z": 102,
+      "group": 3,
+      "period": 7,
+      "x": 3.866667,
+      "y": 7.0
+    },
+    {
+      "element_id": 103,
+      "symbol": "Lr",
+      "Z": 103,
+      "group": 3,
+      "period": 7,
+      "x": 3.933333,
+      "y": 7.0
+    },
+    {
+      "element_id": 104,
+      "symbol": "Rf",
+      "Z": 104,
+      "group": 4,
+      "period": 7,
+      "x": 4.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 105,
+      "symbol": "Db",
+      "Z": 105,
+      "group": 5,
+      "period": 7,
+      "x": 5.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 106,
+      "symbol": "Sg",
+      "Z": 106,
+      "group": 6,
+      "period": 7,
+      "x": 6.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 107,
+      "symbol": "Bh",
+      "Z": 107,
+      "group": 7,
+      "period": 7,
+      "x": 7.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 108,
+      "symbol": "Hs",
+      "Z": 108,
+      "group": 8,
+      "period": 7,
+      "x": 8.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 109,
+      "symbol": "Mt",
+      "Z": 109,
+      "group": 9,
+      "period": 7,
+      "x": 9.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 110,
+      "symbol": "Ds",
+      "Z": 110,
+      "group": 10,
+      "period": 7,
+      "x": 10.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 111,
+      "symbol": "Rg",
+      "Z": 111,
+      "group": 11,
+      "period": 7,
+      "x": 11.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 112,
+      "symbol": "Cn",
+      "Z": 112,
+      "group": 12,
+      "period": 7,
+      "x": 12.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 113,
+      "symbol": "Nh",
+      "Z": 113,
+      "group": 13,
+      "period": 7,
+      "x": 13.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 114,
+      "symbol": "Fl",
+      "Z": 114,
+      "group": 14,
+      "period": 7,
+      "x": 14.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 115,
+      "symbol": "Mc",
+      "Z": 115,
+      "group": 15,
+      "period": 7,
+      "x": 15.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 116,
+      "symbol": "Lv",
+      "Z": 116,
+      "group": 16,
+      "period": 7,
+      "x": 16.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 117,
+      "symbol": "Ts",
+      "Z": 117,
+      "group": 17,
+      "period": 7,
+      "x": 17.0,
+      "y": 7.0
+    },
+    {
+      "element_id": 118,
+      "symbol": "Og",
+      "Z": 118,
+      "group": 18,
+      "period": 7,
+      "x": 18.0,
+      "y": 7.0
+    }
+  ],
+  "by_symbol": {
+    "H": {
+      "element_id": 1,
+      "symbol": "H",
+      "Z": 1,
+      "group": 1,
+      "period": 1,
+      "x": 1.0,
+      "y": 1.0
+    },
+    "He": {
+      "element_id": 2,
+      "symbol": "He",
+      "Z": 2,
+      "group": 18,
+      "period": 1,
+      "x": 18.0,
+      "y": 1.0
+    },
+    "Li": {
+      "element_id": 3,
+      "symbol": "Li",
+      "Z": 3,
+      "group": 1,
+      "period": 2,
+      "x": 1.0,
+      "y": 2.0
+    },
+    "Be": {
+      "element_id": 4,
+      "symbol": "Be",
+      "Z": 4,
+      "group": 2,
+      "period": 2,
+      "x": 2.0,
+      "y": 2.0
+    },
+    "B": {
+      "element_id": 5,
+      "symbol": "B",
+      "Z": 5,
+      "group": 13,
+      "period": 2,
+      "x": 13.0,
+      "y": 2.0
+    },
+    "C": {
+      "element_id": 6,
+      "symbol": "C",
+      "Z": 6,
+      "group": 14,
+      "period": 2,
+      "x": 14.0,
+      "y": 2.0
+    },
+    "N": {
+      "element_id": 7,
+      "symbol": "N",
+      "Z": 7,
+      "group": 15,
+      "period": 2,
+      "x": 15.0,
+      "y": 2.0
+    },
+    "O": {
+      "element_id": 8,
+      "symbol": "O",
+      "Z": 8,
+      "group": 16,
+      "period": 2,
+      "x": 16.0,
+      "y": 2.0
+    },
+    "F": {
+      "element_id": 9,
+      "symbol": "F",
+      "Z": 9,
+      "group": 17,
+      "period": 2,
+      "x": 17.0,
+      "y": 2.0
+    },
+    "Ne": {
+      "element_id": 10,
+      "symbol": "Ne",
+      "Z": 10,
+      "group": 18,
+      "period": 2,
+      "x": 18.0,
+      "y": 2.0
+    },
+    "Na": {
+      "element_id": 11,
+      "symbol": "Na",
+      "Z": 11,
+      "group": 1,
+      "period": 3,
+      "x": 1.0,
+      "y": 3.0
+    },
+    "Mg": {
+      "element_id": 12,
+      "symbol": "Mg",
+      "Z": 12,
+      "group": 2,
+      "period": 3,
+      "x": 2.0,
+      "y": 3.0
+    },
+    "Al": {
+      "element_id": 13,
+      "symbol": "Al",
+      "Z": 13,
+      "group": 13,
+      "period": 3,
+      "x": 13.0,
+      "y": 3.0
+    },
+    "Si": {
+      "element_id": 14,
+      "symbol": "Si",
+      "Z": 14,
+      "group": 14,
+      "period": 3,
+      "x": 14.0,
+      "y": 3.0
+    },
+    "P": {
+      "element_id": 15,
+      "symbol": "P",
+      "Z": 15,
+      "group": 15,
+      "period": 3,
+      "x": 15.0,
+      "y": 3.0
+    },
+    "S": {
+      "element_id": 16,
+      "symbol": "S",
+      "Z": 16,
+      "group": 16,
+      "period": 3,
+      "x": 16.0,
+      "y": 3.0
+    },
+    "Cl": {
+      "element_id": 17,
+      "symbol": "Cl",
+      "Z": 17,
+      "group": 17,
+      "period": 3,
+      "x": 17.0,
+      "y": 3.0
+    },
+    "Ar": {
+      "element_id": 18,
+      "symbol": "Ar",
+      "Z": 18,
+      "group": 18,
+      "period": 3,
+      "x": 18.0,
+      "y": 3.0
+    },
+    "K": {
+      "element_id": 19,
+      "symbol": "K",
+      "Z": 19,
+      "group": 1,
+      "period": 4,
+      "x": 1.0,
+      "y": 4.0
+    },
+    "Ca": {
+      "element_id": 20,
+      "symbol": "Ca",
+      "Z": 20,
+      "group": 2,
+      "period": 4,
+      "x": 2.0,
+      "y": 4.0
+    },
+    "Sc": {
+      "element_id": 21,
+      "symbol": "Sc",
+      "Z": 21,
+      "group": 3,
+      "period": 4,
+      "x": 3.0,
+      "y": 4.0
+    },
+    "Ti": {
+      "element_id": 22,
+      "symbol": "Ti",
+      "Z": 22,
+      "group": 4,
+      "period": 4,
+      "x": 4.0,
+      "y": 4.0
+    },
+    "V": {
+      "element_id": 23,
+      "symbol": "V",
+      "Z": 23,
+      "group": 5,
+      "period": 4,
+      "x": 5.0,
+      "y": 4.0
+    },
+    "Cr": {
+      "element_id": 24,
+      "symbol": "Cr",
+      "Z": 24,
+      "group": 6,
+      "period": 4,
+      "x": 6.0,
+      "y": 4.0
+    },
+    "Mn": {
+      "element_id": 25,
+      "symbol": "Mn",
+      "Z": 25,
+      "group": 7,
+      "period": 4,
+      "x": 7.0,
+      "y": 4.0
+    },
+    "Fe": {
+      "element_id": 26,
+      "symbol": "Fe",
+      "Z": 26,
+      "group": 8,
+      "period": 4,
+      "x": 8.0,
+      "y": 4.0
+    },
+    "Co": {
+      "element_id": 27,
+      "symbol": "Co",
+      "Z": 27,
+      "group": 9,
+      "period": 4,
+      "x": 9.0,
+      "y": 4.0
+    },
+    "Ni": {
+      "element_id": 28,
+      "symbol": "Ni",
+      "Z": 28,
+      "group": 10,
+      "period": 4,
+      "x": 10.0,
+      "y": 4.0
+    },
+    "Cu": {
+      "element_id": 29,
+      "symbol": "Cu",
+      "Z": 29,
+      "group": 11,
+      "period": 4,
+      "x": 11.0,
+      "y": 4.0
+    },
+    "Zn": {
+      "element_id": 30,
+      "symbol": "Zn",
+      "Z": 30,
+      "group": 12,
+      "period": 4,
+      "x": 12.0,
+      "y": 4.0
+    },
+    "Ga": {
+      "element_id": 31,
+      "symbol": "Ga",
+      "Z": 31,
+      "group": 13,
+      "period": 4,
+      "x": 13.0,
+      "y": 4.0
+    },
+    "Ge": {
+      "element_id": 32,
+      "symbol": "Ge",
+      "Z": 32,
+      "group": 14,
+      "period": 4,
+      "x": 14.0,
+      "y": 4.0
+    },
+    "As": {
+      "element_id": 33,
+      "symbol": "As",
+      "Z": 33,
+      "group": 15,
+      "period": 4,
+      "x": 15.0,
+      "y": 4.0
+    },
+    "Se": {
+      "element_id": 34,
+      "symbol": "Se",
+      "Z": 34,
+      "group": 16,
+      "period": 4,
+      "x": 16.0,
+      "y": 4.0
+    },
+    "Br": {
+      "element_id": 35,
+      "symbol": "Br",
+      "Z": 35,
+      "group": 17,
+      "period": 4,
+      "x": 17.0,
+      "y": 4.0
+    },
+    "Kr": {
+      "element_id": 36,
+      "symbol": "Kr",
+      "Z": 36,
+      "group": 18,
+      "period": 4,
+      "x": 18.0,
+      "y": 4.0
+    },
+    "Rb": {
+      "element_id": 37,
+      "symbol": "Rb",
+      "Z": 37,
+      "group": 1,
+      "period": 5,
+      "x": 1.0,
+      "y": 5.0
+    },
+    "Sr": {
+      "element_id": 38,
+      "symbol": "Sr",
+      "Z": 38,
+      "group": 2,
+      "period": 5,
+      "x": 2.0,
+      "y": 5.0
+    },
+    "Y": {
+      "element_id": 39,
+      "symbol": "Y",
+      "Z": 39,
+      "group": 3,
+      "period": 5,
+      "x": 3.0,
+      "y": 5.0
+    },
+    "Zr": {
+      "element_id": 40,
+      "symbol": "Zr",
+      "Z": 40,
+      "group": 4,
+      "period": 5,
+      "x": 4.0,
+      "y": 5.0
+    },
+    "Nb": {
+      "element_id": 41,
+      "symbol": "Nb",
+      "Z": 41,
+      "group": 5,
+      "period": 5,
+      "x": 5.0,
+      "y": 5.0
+    },
+    "Mo": {
+      "element_id": 42,
+      "symbol": "Mo",
+      "Z": 42,
+      "group": 6,
+      "period": 5,
+      "x": 6.0,
+      "y": 5.0
+    },
+    "Tc": {
+      "element_id": 43,
+      "symbol": "Tc",
+      "Z": 43,
+      "group": 7,
+      "period": 5,
+      "x": 7.0,
+      "y": 5.0
+    },
+    "Ru": {
+      "element_id": 44,
+      "symbol": "Ru",
+      "Z": 44,
+      "group": 8,
+      "period": 5,
+      "x": 8.0,
+      "y": 5.0
+    },
+    "Rh": {
+      "element_id": 45,
+      "symbol": "Rh",
+      "Z": 45,
+      "group": 9,
+      "period": 5,
+      "x": 9.0,
+      "y": 5.0
+    },
+    "Pd": {
+      "element_id": 46,
+      "symbol": "Pd",
+      "Z": 46,
+      "group": 10,
+      "period": 5,
+      "x": 10.0,
+      "y": 5.0
+    },
+    "Ag": {
+      "element_id": 47,
+      "symbol": "Ag",
+      "Z": 47,
+      "group": 11,
+      "period": 5,
+      "x": 11.0,
+      "y": 5.0
+    },
+    "Cd": {
+      "element_id": 48,
+      "symbol": "Cd",
+      "Z": 48,
+      "group": 12,
+      "period": 5,
+      "x": 12.0,
+      "y": 5.0
+    },
+    "In": {
+      "element_id": 49,
+      "symbol": "In",
+      "Z": 49,
+      "group": 13,
+      "period": 5,
+      "x": 13.0,
+      "y": 5.0
+    },
+    "Sn": {
+      "element_id": 50,
+      "symbol": "Sn",
+      "Z": 50,
+      "group": 14,
+      "period": 5,
+      "x": 14.0,
+      "y": 5.0
+    },
+    "Sb": {
+      "element_id": 51,
+      "symbol": "Sb",
+      "Z": 51,
+      "group": 15,
+      "period": 5,
+      "x": 15.0,
+      "y": 5.0
+    },
+    "Te": {
+      "element_id": 52,
+      "symbol": "Te",
+      "Z": 52,
+      "group": 16,
+      "period": 5,
+      "x": 16.0,
+      "y": 5.0
+    },
+    "I": {
+      "element_id": 53,
+      "symbol": "I",
+      "Z": 53,
+      "group": 17,
+      "period": 5,
+      "x": 17.0,
+      "y": 5.0
+    },
+    "Xe": {
+      "element_id": 54,
+      "symbol": "Xe",
+      "Z": 54,
+      "group": 18,
+      "period": 5,
+      "x": 18.0,
+      "y": 5.0
+    },
+    "Cs": {
+      "element_id": 55,
+      "symbol": "Cs",
+      "Z": 55,
+      "group": 1,
+      "period": 6,
+      "x": 1.0,
+      "y": 6.0
+    },
+    "Ba": {
+      "element_id": 56,
+      "symbol": "Ba",
+      "Z": 56,
+      "group": 2,
+      "period": 6,
+      "x": 2.0,
+      "y": 6.0
+    },
+    "La": {
+      "element_id": 57,
+      "symbol": "La",
+      "Z": 57,
+      "group": 3,
+      "period": 6,
+      "x": 3.0,
+      "y": 6.0
+    },
+    "Ce": {
+      "element_id": 58,
+      "symbol": "Ce",
+      "Z": 58,
+      "group": 3,
+      "period": 6,
+      "x": 3.066667,
+      "y": 6.0
+    },
+    "Pr": {
+      "element_id": 59,
+      "symbol": "Pr",
+      "Z": 59,
+      "group": 3,
+      "period": 6,
+      "x": 3.133333,
+      "y": 6.0
+    },
+    "Nd": {
+      "element_id": 60,
+      "symbol": "Nd",
+      "Z": 60,
+      "group": 3,
+      "period": 6,
+      "x": 3.2,
+      "y": 6.0
+    },
+    "Pm": {
+      "element_id": 61,
+      "symbol": "Pm",
+      "Z": 61,
+      "group": 3,
+      "period": 6,
+      "x": 3.266667,
+      "y": 6.0
+    },
+    "Sm": {
+      "element_id": 62,
+      "symbol": "Sm",
+      "Z": 62,
+      "group": 3,
+      "period": 6,
+      "x": 3.333333,
+      "y": 6.0
+    },
+    "Eu": {
+      "element_id": 63,
+      "symbol": "Eu",
+      "Z": 63,
+      "group": 3,
+      "period": 6,
+      "x": 3.4,
+      "y": 6.0
+    },
+    "Gd": {
+      "element_id": 64,
+      "symbol": "Gd",
+      "Z": 64,
+      "group": 3,
+      "period": 6,
+      "x": 3.466667,
+      "y": 6.0
+    },
+    "Tb": {
+      "element_id": 65,
+      "symbol": "Tb",
+      "Z": 65,
+      "group": 3,
+      "period": 6,
+      "x": 3.533333,
+      "y": 6.0
+    },
+    "Dy": {
+      "element_id": 66,
+      "symbol": "Dy",
+      "Z": 66,
+      "group": 3,
+      "period": 6,
+      "x": 3.6,
+      "y": 6.0
+    },
+    "Ho": {
+      "element_id": 67,
+      "symbol": "Ho",
+      "Z": 67,
+      "group": 3,
+      "period": 6,
+      "x": 3.666667,
+      "y": 6.0
+    },
+    "Er": {
+      "element_id": 68,
+      "symbol": "Er",
+      "Z": 68,
+      "group": 3,
+      "period": 6,
+      "x": 3.733333,
+      "y": 6.0
+    },
+    "Tm": {
+      "element_id": 69,
+      "symbol": "Tm",
+      "Z": 69,
+      "group": 3,
+      "period": 6,
+      "x": 3.8,
+      "y": 6.0
+    },
+    "Yb": {
+      "element_id": 70,
+      "symbol": "Yb",
+      "Z": 70,
+      "group": 3,
+      "period": 6,
+      "x": 3.866667,
+      "y": 6.0
+    },
+    "Lu": {
+      "element_id": 71,
+      "symbol": "Lu",
+      "Z": 71,
+      "group": 3,
+      "period": 6,
+      "x": 3.933333,
+      "y": 6.0
+    },
+    "Hf": {
+      "element_id": 72,
+      "symbol": "Hf",
+      "Z": 72,
+      "group": 4,
+      "period": 6,
+      "x": 4.0,
+      "y": 6.0
+    },
+    "Ta": {
+      "element_id": 73,
+      "symbol": "Ta",
+      "Z": 73,
+      "group": 5,
+      "period": 6,
+      "x": 5.0,
+      "y": 6.0
+    },
+    "W": {
+      "element_id": 74,
+      "symbol": "W",
+      "Z": 74,
+      "group": 6,
+      "period": 6,
+      "x": 6.0,
+      "y": 6.0
+    },
+    "Re": {
+      "element_id": 75,
+      "symbol": "Re",
+      "Z": 75,
+      "group": 7,
+      "period": 6,
+      "x": 7.0,
+      "y": 6.0
+    },
+    "Os": {
+      "element_id": 76,
+      "symbol": "Os",
+      "Z": 76,
+      "group": 8,
+      "period": 6,
+      "x": 8.0,
+      "y": 6.0
+    },
+    "Ir": {
+      "element_id": 77,
+      "symbol": "Ir",
+      "Z": 77,
+      "group": 9,
+      "period": 6,
+      "x": 9.0,
+      "y": 6.0
+    },
+    "Pt": {
+      "element_id": 78,
+      "symbol": "Pt",
+      "Z": 78,
+      "group": 10,
+      "period": 6,
+      "x": 10.0,
+      "y": 6.0
+    },
+    "Au": {
+      "element_id": 79,
+      "symbol": "Au",
+      "Z": 79,
+      "group": 11,
+      "period": 6,
+      "x": 11.0,
+      "y": 6.0
+    },
+    "Hg": {
+      "element_id": 80,
+      "symbol": "Hg",
+      "Z": 80,
+      "group": 12,
+      "period": 6,
+      "x": 12.0,
+      "y": 6.0
+    },
+    "Tl": {
+      "element_id": 81,
+      "symbol": "Tl",
+      "Z": 81,
+      "group": 13,
+      "period": 6,
+      "x": 13.0,
+      "y": 6.0
+    },
+    "Pb": {
+      "element_id": 82,
+      "symbol": "Pb",
+      "Z": 82,
+      "group": 14,
+      "period": 6,
+      "x": 14.0,
+      "y": 6.0
+    },
+    "Bi": {
+      "element_id": 83,
+      "symbol": "Bi",
+      "Z": 83,
+      "group": 15,
+      "period": 6,
+      "x": 15.0,
+      "y": 6.0
+    },
+    "Po": {
+      "element_id": 84,
+      "symbol": "Po",
+      "Z": 84,
+      "group": 16,
+      "period": 6,
+      "x": 16.0,
+      "y": 6.0
+    },
+    "At": {
+      "element_id": 85,
+      "symbol": "At",
+      "Z": 85,
+      "group": 17,
+      "period": 6,
+      "x": 17.0,
+      "y": 6.0
+    },
+    "Rn": {
+      "element_id": 86,
+      "symbol": "Rn",
+      "Z": 86,
+      "group": 18,
+      "period": 6,
+      "x": 18.0,
+      "y": 6.0
+    },
+    "Fr": {
+      "element_id": 87,
+      "symbol": "Fr",
+      "Z": 87,
+      "group": 1,
+      "period": 7,
+      "x": 1.0,
+      "y": 7.0
+    },
+    "Ra": {
+      "element_id": 88,
+      "symbol": "Ra",
+      "Z": 88,
+      "group": 2,
+      "period": 7,
+      "x": 2.0,
+      "y": 7.0
+    },
+    "Ac": {
+      "element_id": 89,
+      "symbol": "Ac",
+      "Z": 89,
+      "group": 3,
+      "period": 7,
+      "x": 3.0,
+      "y": 7.0
+    },
+    "Th": {
+      "element_id": 90,
+      "symbol": "Th",
+      "Z": 90,
+      "group": 3,
+      "period": 7,
+      "x": 3.066667,
+      "y": 7.0
+    },
+    "Pa": {
+      "element_id": 91,
+      "symbol": "Pa",
+      "Z": 91,
+      "group": 3,
+      "period": 7,
+      "x": 3.133333,
+      "y": 7.0
+    },
+    "U": {
+      "element_id": 92,
+      "symbol": "U",
+      "Z": 92,
+      "group": 3,
+      "period": 7,
+      "x": 3.2,
+      "y": 7.0
+    },
+    "Np": {
+      "element_id": 93,
+      "symbol": "Np",
+      "Z": 93,
+      "group": 3,
+      "period": 7,
+      "x": 3.266667,
+      "y": 7.0
+    },
+    "Pu": {
+      "element_id": 94,
+      "symbol": "Pu",
+      "Z": 94,
+      "group": 3,
+      "period": 7,
+      "x": 3.333333,
+      "y": 7.0
+    },
+    "Am": {
+      "element_id": 95,
+      "symbol": "Am",
+      "Z": 95,
+      "group": 3,
+      "period": 7,
+      "x": 3.4,
+      "y": 7.0
+    },
+    "Cm": {
+      "element_id": 96,
+      "symbol": "Cm",
+      "Z": 96,
+      "group": 3,
+      "period": 7,
+      "x": 3.466667,
+      "y": 7.0
+    },
+    "Bk": {
+      "element_id": 97,
+      "symbol": "Bk",
+      "Z": 97,
+      "group": 3,
+      "period": 7,
+      "x": 3.533333,
+      "y": 7.0
+    },
+    "Cf": {
+      "element_id": 98,
+      "symbol": "Cf",
+      "Z": 98,
+      "group": 3,
+      "period": 7,
+      "x": 3.6,
+      "y": 7.0
+    },
+    "Es": {
+      "element_id": 99,
+      "symbol": "Es",
+      "Z": 99,
+      "group": 3,
+      "period": 7,
+      "x": 3.666667,
+      "y": 7.0
+    },
+    "Fm": {
+      "element_id": 100,
+      "symbol": "Fm",
+      "Z": 100,
+      "group": 3,
+      "period": 7,
+      "x": 3.733333,
+      "y": 7.0
+    },
+    "Md": {
+      "element_id": 101,
+      "symbol": "Md",
+      "Z": 101,
+      "group": 3,
+      "period": 7,
+      "x": 3.8,
+      "y": 7.0
+    },
+    "No": {
+      "element_id": 102,
+      "symbol": "No",
+      "Z": 102,
+      "group": 3,
+      "period": 7,
+      "x": 3.866667,
+      "y": 7.0
+    },
+    "Lr": {
+      "element_id": 103,
+      "symbol": "Lr",
+      "Z": 103,
+      "group": 3,
+      "period": 7,
+      "x": 3.933333,
+      "y": 7.0
+    },
+    "Rf": {
+      "element_id": 104,
+      "symbol": "Rf",
+      "Z": 104,
+      "group": 4,
+      "period": 7,
+      "x": 4.0,
+      "y": 7.0
+    },
+    "Db": {
+      "element_id": 105,
+      "symbol": "Db",
+      "Z": 105,
+      "group": 5,
+      "period": 7,
+      "x": 5.0,
+      "y": 7.0
+    },
+    "Sg": {
+      "element_id": 106,
+      "symbol": "Sg",
+      "Z": 106,
+      "group": 6,
+      "period": 7,
+      "x": 6.0,
+      "y": 7.0
+    },
+    "Bh": {
+      "element_id": 107,
+      "symbol": "Bh",
+      "Z": 107,
+      "group": 7,
+      "period": 7,
+      "x": 7.0,
+      "y": 7.0
+    },
+    "Hs": {
+      "element_id": 108,
+      "symbol": "Hs",
+      "Z": 108,
+      "group": 8,
+      "period": 7,
+      "x": 8.0,
+      "y": 7.0
+    },
+    "Mt": {
+      "element_id": 109,
+      "symbol": "Mt",
+      "Z": 109,
+      "group": 9,
+      "period": 7,
+      "x": 9.0,
+      "y": 7.0
+    },
+    "Ds": {
+      "element_id": 110,
+      "symbol": "Ds",
+      "Z": 110,
+      "group": 10,
+      "period": 7,
+      "x": 10.0,
+      "y": 7.0
+    },
+    "Rg": {
+      "element_id": 111,
+      "symbol": "Rg",
+      "Z": 111,
+      "group": 11,
+      "period": 7,
+      "x": 11.0,
+      "y": 7.0
+    },
+    "Cn": {
+      "element_id": 112,
+      "symbol": "Cn",
+      "Z": 112,
+      "group": 12,
+      "period": 7,
+      "x": 12.0,
+      "y": 7.0
+    },
+    "Nh": {
+      "element_id": 113,
+      "symbol": "Nh",
+      "Z": 113,
+      "group": 13,
+      "period": 7,
+      "x": 13.0,
+      "y": 7.0
+    },
+    "Fl": {
+      "element_id": 114,
+      "symbol": "Fl",
+      "Z": 114,
+      "group": 14,
+      "period": 7,
+      "x": 14.0,
+      "y": 7.0
+    },
+    "Mc": {
+      "element_id": 115,
+      "symbol": "Mc",
+      "Z": 115,
+      "group": 15,
+      "period": 7,
+      "x": 15.0,
+      "y": 7.0
+    },
+    "Lv": {
+      "element_id": 116,
+      "symbol": "Lv",
+      "Z": 116,
+      "group": 16,
+      "period": 7,
+      "x": 16.0,
+      "y": 7.0
+    },
+    "Ts": {
+      "element_id": 117,
+      "symbol": "Ts",
+      "Z": 117,
+      "group": 17,
+      "period": 7,
+      "x": 17.0,
+      "y": 7.0
+    },
+    "Og": {
+      "element_id": 118,
+      "symbol": "Og",
+      "Z": 118,
+      "group": 18,
+      "period": 7,
+      "x": 18.0,
+      "y": 7.0
+    }
+  },
+  "by_element_id": {
+    "1": {
+      "element_id": 1,
+      "symbol": "H",
+      "Z": 1,
+      "group": 1,
+      "period": 1,
+      "x": 1.0,
+      "y": 1.0
+    },
+    "2": {
+      "element_id": 2,
+      "symbol": "He",
+      "Z": 2,
+      "group": 18,
+      "period": 1,
+      "x": 18.0,
+      "y": 1.0
+    },
+    "3": {
+      "element_id": 3,
+      "symbol": "Li",
+      "Z": 3,
+      "group": 1,
+      "period": 2,
+      "x": 1.0,
+      "y": 2.0
+    },
+    "4": {
+      "element_id": 4,
+      "symbol": "Be",
+      "Z": 4,
+      "group": 2,
+      "period": 2,
+      "x": 2.0,
+      "y": 2.0
+    },
+    "5": {
+      "element_id": 5,
+      "symbol": "B",
+      "Z": 5,
+      "group": 13,
+      "period": 2,
+      "x": 13.0,
+      "y": 2.0
+    },
+    "6": {
+      "element_id": 6,
+      "symbol": "C",
+      "Z": 6,
+      "group": 14,
+      "period": 2,
+      "x": 14.0,
+      "y": 2.0
+    },
+    "7": {
+      "element_id": 7,
+      "symbol": "N",
+      "Z": 7,
+      "group": 15,
+      "period": 2,
+      "x": 15.0,
+      "y": 2.0
+    },
+    "8": {
+      "element_id": 8,
+      "symbol": "O",
+      "Z": 8,
+      "group": 16,
+      "period": 2,
+      "x": 16.0,
+      "y": 2.0
+    },
+    "9": {
+      "element_id": 9,
+      "symbol": "F",
+      "Z": 9,
+      "group": 17,
+      "period": 2,
+      "x": 17.0,
+      "y": 2.0
+    },
+    "10": {
+      "element_id": 10,
+      "symbol": "Ne",
+      "Z": 10,
+      "group": 18,
+      "period": 2,
+      "x": 18.0,
+      "y": 2.0
+    },
+    "11": {
+      "element_id": 11,
+      "symbol": "Na",
+      "Z": 11,
+      "group": 1,
+      "period": 3,
+      "x": 1.0,
+      "y": 3.0
+    },
+    "12": {
+      "element_id": 12,
+      "symbol": "Mg",
+      "Z": 12,
+      "group": 2,
+      "period": 3,
+      "x": 2.0,
+      "y": 3.0
+    },
+    "13": {
+      "element_id": 13,
+      "symbol": "Al",
+      "Z": 13,
+      "group": 13,
+      "period": 3,
+      "x": 13.0,
+      "y": 3.0
+    },
+    "14": {
+      "element_id": 14,
+      "symbol": "Si",
+      "Z": 14,
+      "group": 14,
+      "period": 3,
+      "x": 14.0,
+      "y": 3.0
+    },
+    "15": {
+      "element_id": 15,
+      "symbol": "P",
+      "Z": 15,
+      "group": 15,
+      "period": 3,
+      "x": 15.0,
+      "y": 3.0
+    },
+    "16": {
+      "element_id": 16,
+      "symbol": "S",
+      "Z": 16,
+      "group": 16,
+      "period": 3,
+      "x": 16.0,
+      "y": 3.0
+    },
+    "17": {
+      "element_id": 17,
+      "symbol": "Cl",
+      "Z": 17,
+      "group": 17,
+      "period": 3,
+      "x": 17.0,
+      "y": 3.0
+    },
+    "18": {
+      "element_id": 18,
+      "symbol": "Ar",
+      "Z": 18,
+      "group": 18,
+      "period": 3,
+      "x": 18.0,
+      "y": 3.0
+    },
+    "19": {
+      "element_id": 19,
+      "symbol": "K",
+      "Z": 19,
+      "group": 1,
+      "period": 4,
+      "x": 1.0,
+      "y": 4.0
+    },
+    "20": {
+      "element_id": 20,
+      "symbol": "Ca",
+      "Z": 20,
+      "group": 2,
+      "period": 4,
+      "x": 2.0,
+      "y": 4.0
+    },
+    "21": {
+      "element_id": 21,
+      "symbol": "Sc",
+      "Z": 21,
+      "group": 3,
+      "period": 4,
+      "x": 3.0,
+      "y": 4.0
+    },
+    "22": {
+      "element_id": 22,
+      "symbol": "Ti",
+      "Z": 22,
+      "group": 4,
+      "period": 4,
+      "x": 4.0,
+      "y": 4.0
+    },
+    "23": {
+      "element_id": 23,
+      "symbol": "V",
+      "Z": 23,
+      "group": 5,
+      "period": 4,
+      "x": 5.0,
+      "y": 4.0
+    },
+    "24": {
+      "element_id": 24,
+      "symbol": "Cr",
+      "Z": 24,
+      "group": 6,
+      "period": 4,
+      "x": 6.0,
+      "y": 4.0
+    },
+    "25": {
+      "element_id": 25,
+      "symbol": "Mn",
+      "Z": 25,
+      "group": 7,
+      "period": 4,
+      "x": 7.0,
+      "y": 4.0
+    },
+    "26": {
+      "element_id": 26,
+      "symbol": "Fe",
+      "Z": 26,
+      "group": 8,
+      "period": 4,
+      "x": 8.0,
+      "y": 4.0
+    },
+    "27": {
+      "element_id": 27,
+      "symbol": "Co",
+      "Z": 27,
+      "group": 9,
+      "period": 4,
+      "x": 9.0,
+      "y": 4.0
+    },
+    "28": {
+      "element_id": 28,
+      "symbol": "Ni",
+      "Z": 28,
+      "group": 10,
+      "period": 4,
+      "x": 10.0,
+      "y": 4.0
+    },
+    "29": {
+      "element_id": 29,
+      "symbol": "Cu",
+      "Z": 29,
+      "group": 11,
+      "period": 4,
+      "x": 11.0,
+      "y": 4.0
+    },
+    "30": {
+      "element_id": 30,
+      "symbol": "Zn",
+      "Z": 30,
+      "group": 12,
+      "period": 4,
+      "x": 12.0,
+      "y": 4.0
+    },
+    "31": {
+      "element_id": 31,
+      "symbol": "Ga",
+      "Z": 31,
+      "group": 13,
+      "period": 4,
+      "x": 13.0,
+      "y": 4.0
+    },
+    "32": {
+      "element_id": 32,
+      "symbol": "Ge",
+      "Z": 32,
+      "group": 14,
+      "period": 4,
+      "x": 14.0,
+      "y": 4.0
+    },
+    "33": {
+      "element_id": 33,
+      "symbol": "As",
+      "Z": 33,
+      "group": 15,
+      "period": 4,
+      "x": 15.0,
+      "y": 4.0
+    },
+    "34": {
+      "element_id": 34,
+      "symbol": "Se",
+      "Z": 34,
+      "group": 16,
+      "period": 4,
+      "x": 16.0,
+      "y": 4.0
+    },
+    "35": {
+      "element_id": 35,
+      "symbol": "Br",
+      "Z": 35,
+      "group": 17,
+      "period": 4,
+      "x": 17.0,
+      "y": 4.0
+    },
+    "36": {
+      "element_id": 36,
+      "symbol": "Kr",
+      "Z": 36,
+      "group": 18,
+      "period": 4,
+      "x": 18.0,
+      "y": 4.0
+    },
+    "37": {
+      "element_id": 37,
+      "symbol": "Rb",
+      "Z": 37,
+      "group": 1,
+      "period": 5,
+      "x": 1.0,
+      "y": 5.0
+    },
+    "38": {
+      "element_id": 38,
+      "symbol": "Sr",
+      "Z": 38,
+      "group": 2,
+      "period": 5,
+      "x": 2.0,
+      "y": 5.0
+    },
+    "39": {
+      "element_id": 39,
+      "symbol": "Y",
+      "Z": 39,
+      "group": 3,
+      "period": 5,
+      "x": 3.0,
+      "y": 5.0
+    },
+    "40": {
+      "element_id": 40,
+      "symbol": "Zr",
+      "Z": 40,
+      "group": 4,
+      "period": 5,
+      "x": 4.0,
+      "y": 5.0
+    },
+    "41": {
+      "element_id": 41,
+      "symbol": "Nb",
+      "Z": 41,
+      "group": 5,
+      "period": 5,
+      "x": 5.0,
+      "y": 5.0
+    },
+    "42": {
+      "element_id": 42,
+      "symbol": "Mo",
+      "Z": 42,
+      "group": 6,
+      "period": 5,
+      "x": 6.0,
+      "y": 5.0
+    },
+    "43": {
+      "element_id": 43,
+      "symbol": "Tc",
+      "Z": 43,
+      "group": 7,
+      "period": 5,
+      "x": 7.0,
+      "y": 5.0
+    },
+    "44": {
+      "element_id": 44,
+      "symbol": "Ru",
+      "Z": 44,
+      "group": 8,
+      "period": 5,
+      "x": 8.0,
+      "y": 5.0
+    },
+    "45": {
+      "element_id": 45,
+      "symbol": "Rh",
+      "Z": 45,
+      "group": 9,
+      "period": 5,
+      "x": 9.0,
+      "y": 5.0
+    },
+    "46": {
+      "element_id": 46,
+      "symbol": "Pd",
+      "Z": 46,
+      "group": 10,
+      "period": 5,
+      "x": 10.0,
+      "y": 5.0
+    },
+    "47": {
+      "element_id": 47,
+      "symbol": "Ag",
+      "Z": 47,
+      "group": 11,
+      "period": 5,
+      "x": 11.0,
+      "y": 5.0
+    },
+    "48": {
+      "element_id": 48,
+      "symbol": "Cd",
+      "Z": 48,
+      "group": 12,
+      "period": 5,
+      "x": 12.0,
+      "y": 5.0
+    },
+    "49": {
+      "element_id": 49,
+      "symbol": "In",
+      "Z": 49,
+      "group": 13,
+      "period": 5,
+      "x": 13.0,
+      "y": 5.0
+    },
+    "50": {
+      "element_id": 50,
+      "symbol": "Sn",
+      "Z": 50,
+      "group": 14,
+      "period": 5,
+      "x": 14.0,
+      "y": 5.0
+    },
+    "51": {
+      "element_id": 51,
+      "symbol": "Sb",
+      "Z": 51,
+      "group": 15,
+      "period": 5,
+      "x": 15.0,
+      "y": 5.0
+    },
+    "52": {
+      "element_id": 52,
+      "symbol": "Te",
+      "Z": 52,
+      "group": 16,
+      "period": 5,
+      "x": 16.0,
+      "y": 5.0
+    },
+    "53": {
+      "element_id": 53,
+      "symbol": "I",
+      "Z": 53,
+      "group": 17,
+      "period": 5,
+      "x": 17.0,
+      "y": 5.0
+    },
+    "54": {
+      "element_id": 54,
+      "symbol": "Xe",
+      "Z": 54,
+      "group": 18,
+      "period": 5,
+      "x": 18.0,
+      "y": 5.0
+    },
+    "55": {
+      "element_id": 55,
+      "symbol": "Cs",
+      "Z": 55,
+      "group": 1,
+      "period": 6,
+      "x": 1.0,
+      "y": 6.0
+    },
+    "56": {
+      "element_id": 56,
+      "symbol": "Ba",
+      "Z": 56,
+      "group": 2,
+      "period": 6,
+      "x": 2.0,
+      "y": 6.0
+    },
+    "57": {
+      "element_id": 57,
+      "symbol": "La",
+      "Z": 57,
+      "group": 3,
+      "period": 6,
+      "x": 3.0,
+      "y": 6.0
+    },
+    "58": {
+      "element_id": 58,
+      "symbol": "Ce",
+      "Z": 58,
+      "group": 3,
+      "period": 6,
+      "x": 3.066667,
+      "y": 6.0
+    },
+    "59": {
+      "element_id": 59,
+      "symbol": "Pr",
+      "Z": 59,
+      "group": 3,
+      "period": 6,
+      "x": 3.133333,
+      "y": 6.0
+    },
+    "60": {
+      "element_id": 60,
+      "symbol": "Nd",
+      "Z": 60,
+      "group": 3,
+      "period": 6,
+      "x": 3.2,
+      "y": 6.0
+    },
+    "61": {
+      "element_id": 61,
+      "symbol": "Pm",
+      "Z": 61,
+      "group": 3,
+      "period": 6,
+      "x": 3.266667,
+      "y": 6.0
+    },
+    "62": {
+      "element_id": 62,
+      "symbol": "Sm",
+      "Z": 62,
+      "group": 3,
+      "period": 6,
+      "x": 3.333333,
+      "y": 6.0
+    },
+    "63": {
+      "element_id": 63,
+      "symbol": "Eu",
+      "Z": 63,
+      "group": 3,
+      "period": 6,
+      "x": 3.4,
+      "y": 6.0
+    },
+    "64": {
+      "element_id": 64,
+      "symbol": "Gd",
+      "Z": 64,
+      "group": 3,
+      "period": 6,
+      "x": 3.466667,
+      "y": 6.0
+    },
+    "65": {
+      "element_id": 65,
+      "symbol": "Tb",
+      "Z": 65,
+      "group": 3,
+      "period": 6,
+      "x": 3.533333,
+      "y": 6.0
+    },
+    "66": {
+      "element_id": 66,
+      "symbol": "Dy",
+      "Z": 66,
+      "group": 3,
+      "period": 6,
+      "x": 3.6,
+      "y": 6.0
+    },
+    "67": {
+      "element_id": 67,
+      "symbol": "Ho",
+      "Z": 67,
+      "group": 3,
+      "period": 6,
+      "x": 3.666667,
+      "y": 6.0
+    },
+    "68": {
+      "element_id": 68,
+      "symbol": "Er",
+      "Z": 68,
+      "group": 3,
+      "period": 6,
+      "x": 3.733333,
+      "y": 6.0
+    },
+    "69": {
+      "element_id": 69,
+      "symbol": "Tm",
+      "Z": 69,
+      "group": 3,
+      "period": 6,
+      "x": 3.8,
+      "y": 6.0
+    },
+    "70": {
+      "element_id": 70,
+      "symbol": "Yb",
+      "Z": 70,
+      "group": 3,
+      "period": 6,
+      "x": 3.866667,
+      "y": 6.0
+    },
+    "71": {
+      "element_id": 71,
+      "symbol": "Lu",
+      "Z": 71,
+      "group": 3,
+      "period": 6,
+      "x": 3.933333,
+      "y": 6.0
+    },
+    "72": {
+      "element_id": 72,
+      "symbol": "Hf",
+      "Z": 72,
+      "group": 4,
+      "period": 6,
+      "x": 4.0,
+      "y": 6.0
+    },
+    "73": {
+      "element_id": 73,
+      "symbol": "Ta",
+      "Z": 73,
+      "group": 5,
+      "period": 6,
+      "x": 5.0,
+      "y": 6.0
+    },
+    "74": {
+      "element_id": 74,
+      "symbol": "W",
+      "Z": 74,
+      "group": 6,
+      "period": 6,
+      "x": 6.0,
+      "y": 6.0
+    },
+    "75": {
+      "element_id": 75,
+      "symbol": "Re",
+      "Z": 75,
+      "group": 7,
+      "period": 6,
+      "x": 7.0,
+      "y": 6.0
+    },
+    "76": {
+      "element_id": 76,
+      "symbol": "Os",
+      "Z": 76,
+      "group": 8,
+      "period": 6,
+      "x": 8.0,
+      "y": 6.0
+    },
+    "77": {
+      "element_id": 77,
+      "symbol": "Ir",
+      "Z": 77,
+      "group": 9,
+      "period": 6,
+      "x": 9.0,
+      "y": 6.0
+    },
+    "78": {
+      "element_id": 78,
+      "symbol": "Pt",
+      "Z": 78,
+      "group": 10,
+      "period": 6,
+      "x": 10.0,
+      "y": 6.0
+    },
+    "79": {
+      "element_id": 79,
+      "symbol": "Au",
+      "Z": 79,
+      "group": 11,
+      "period": 6,
+      "x": 11.0,
+      "y": 6.0
+    },
+    "80": {
+      "element_id": 80,
+      "symbol": "Hg",
+      "Z": 80,
+      "group": 12,
+      "period": 6,
+      "x": 12.0,
+      "y": 6.0
+    },
+    "81": {
+      "element_id": 81,
+      "symbol": "Tl",
+      "Z": 81,
+      "group": 13,
+      "period": 6,
+      "x": 13.0,
+      "y": 6.0
+    },
+    "82": {
+      "element_id": 82,
+      "symbol": "Pb",
+      "Z": 82,
+      "group": 14,
+      "period": 6,
+      "x": 14.0,
+      "y": 6.0
+    },
+    "83": {
+      "element_id": 83,
+      "symbol": "Bi",
+      "Z": 83,
+      "group": 15,
+      "period": 6,
+      "x": 15.0,
+      "y": 6.0
+    },
+    "84": {
+      "element_id": 84,
+      "symbol": "Po",
+      "Z": 84,
+      "group": 16,
+      "period": 6,
+      "x": 16.0,
+      "y": 6.0
+    },
+    "85": {
+      "element_id": 85,
+      "symbol": "At",
+      "Z": 85,
+      "group": 17,
+      "period": 6,
+      "x": 17.0,
+      "y": 6.0
+    },
+    "86": {
+      "element_id": 86,
+      "symbol": "Rn",
+      "Z": 86,
+      "group": 18,
+      "period": 6,
+      "x": 18.0,
+      "y": 6.0
+    },
+    "87": {
+      "element_id": 87,
+      "symbol": "Fr",
+      "Z": 87,
+      "group": 1,
+      "period": 7,
+      "x": 1.0,
+      "y": 7.0
+    },
+    "88": {
+      "element_id": 88,
+      "symbol": "Ra",
+      "Z": 88,
+      "group": 2,
+      "period": 7,
+      "x": 2.0,
+      "y": 7.0
+    },
+    "89": {
+      "element_id": 89,
+      "symbol": "Ac",
+      "Z": 89,
+      "group": 3,
+      "period": 7,
+      "x": 3.0,
+      "y": 7.0
+    },
+    "90": {
+      "element_id": 90,
+      "symbol": "Th",
+      "Z": 90,
+      "group": 3,
+      "period": 7,
+      "x": 3.066667,
+      "y": 7.0
+    },
+    "91": {
+      "element_id": 91,
+      "symbol": "Pa",
+      "Z": 91,
+      "group": 3,
+      "period": 7,
+      "x": 3.133333,
+      "y": 7.0
+    },
+    "92": {
+      "element_id": 92,
+      "symbol": "U",
+      "Z": 92,
+      "group": 3,
+      "period": 7,
+      "x": 3.2,
+      "y": 7.0
+    },
+    "93": {
+      "element_id": 93,
+      "symbol": "Np",
+      "Z": 93,
+      "group": 3,
+      "period": 7,
+      "x": 3.266667,
+      "y": 7.0
+    },
+    "94": {
+      "element_id": 94,
+      "symbol": "Pu",
+      "Z": 94,
+      "group": 3,
+      "period": 7,
+      "x": 3.333333,
+      "y": 7.0
+    },
+    "95": {
+      "element_id": 95,
+      "symbol": "Am",
+      "Z": 95,
+      "group": 3,
+      "period": 7,
+      "x": 3.4,
+      "y": 7.0
+    },
+    "96": {
+      "element_id": 96,
+      "symbol": "Cm",
+      "Z": 96,
+      "group": 3,
+      "period": 7,
+      "x": 3.466667,
+      "y": 7.0
+    },
+    "97": {
+      "element_id": 97,
+      "symbol": "Bk",
+      "Z": 97,
+      "group": 3,
+      "period": 7,
+      "x": 3.533333,
+      "y": 7.0
+    },
+    "98": {
+      "element_id": 98,
+      "symbol": "Cf",
+      "Z": 98,
+      "group": 3,
+      "period": 7,
+      "x": 3.6,
+      "y": 7.0
+    },
+    "99": {
+      "element_id": 99,
+      "symbol": "Es",
+      "Z": 99,
+      "group": 3,
+      "period": 7,
+      "x": 3.666667,
+      "y": 7.0
+    },
+    "100": {
+      "element_id": 100,
+      "symbol": "Fm",
+      "Z": 100,
+      "group": 3,
+      "period": 7,
+      "x": 3.733333,
+      "y": 7.0
+    },
+    "101": {
+      "element_id": 101,
+      "symbol": "Md",
+      "Z": 101,
+      "group": 3,
+      "period": 7,
+      "x": 3.8,
+      "y": 7.0
+    },
+    "102": {
+      "element_id": 102,
+      "symbol": "No",
+      "Z": 102,
+      "group": 3,
+      "period": 7,
+      "x": 3.866667,
+      "y": 7.0
+    },
+    "103": {
+      "element_id": 103,
+      "symbol": "Lr",
+      "Z": 103,
+      "group": 3,
+      "period": 7,
+      "x": 3.933333,
+      "y": 7.0
+    },
+    "104": {
+      "element_id": 104,
+      "symbol": "Rf",
+      "Z": 104,
+      "group": 4,
+      "period": 7,
+      "x": 4.0,
+      "y": 7.0
+    },
+    "105": {
+      "element_id": 105,
+      "symbol": "Db",
+      "Z": 105,
+      "group": 5,
+      "period": 7,
+      "x": 5.0,
+      "y": 7.0
+    },
+    "106": {
+      "element_id": 106,
+      "symbol": "Sg",
+      "Z": 106,
+      "group": 6,
+      "period": 7,
+      "x": 6.0,
+      "y": 7.0
+    },
+    "107": {
+      "element_id": 107,
+      "symbol": "Bh",
+      "Z": 107,
+      "group": 7,
+      "period": 7,
+      "x": 7.0,
+      "y": 7.0
+    },
+    "108": {
+      "element_id": 108,
+      "symbol": "Hs",
+      "Z": 108,
+      "group": 8,
+      "period": 7,
+      "x": 8.0,
+      "y": 7.0
+    },
+    "109": {
+      "element_id": 109,
+      "symbol": "Mt",
+      "Z": 109,
+      "group": 9,
+      "period": 7,
+      "x": 9.0,
+      "y": 7.0
+    },
+    "110": {
+      "element_id": 110,
+      "symbol": "Ds",
+      "Z": 110,
+      "group": 10,
+      "period": 7,
+      "x": 10.0,
+      "y": 7.0
+    },
+    "111": {
+      "element_id": 111,
+      "symbol": "Rg",
+      "Z": 111,
+      "group": 11,
+      "period": 7,
+      "x": 11.0,
+      "y": 7.0
+    },
+    "112": {
+      "element_id": 112,
+      "symbol": "Cn",
+      "Z": 112,
+      "group": 12,
+      "period": 7,
+      "x": 12.0,
+      "y": 7.0
+    },
+    "113": {
+      "element_id": 113,
+      "symbol": "Nh",
+      "Z": 113,
+      "group": 13,
+      "period": 7,
+      "x": 13.0,
+      "y": 7.0
+    },
+    "114": {
+      "element_id": 114,
+      "symbol": "Fl",
+      "Z": 114,
+      "group": 14,
+      "period": 7,
+      "x": 14.0,
+      "y": 7.0
+    },
+    "115": {
+      "element_id": 115,
+      "symbol": "Mc",
+      "Z": 115,
+      "group": 15,
+      "period": 7,
+      "x": 15.0,
+      "y": 7.0
+    },
+    "116": {
+      "element_id": 116,
+      "symbol": "Lv",
+      "Z": 116,
+      "group": 16,
+      "period": 7,
+      "x": 16.0,
+      "y": 7.0
+    },
+    "117": {
+      "element_id": 117,
+      "symbol": "Ts",
+      "Z": 117,
+      "group": 17,
+      "period": 7,
+      "x": 17.0,
+      "y": 7.0
+    },
+    "118": {
+      "element_id": 118,
+      "symbol": "Og",
+      "Z": 118,
+      "group": 18,
+      "period": 7,
+      "x": 18.0,
+      "y": 7.0
+    }
+  }
+}

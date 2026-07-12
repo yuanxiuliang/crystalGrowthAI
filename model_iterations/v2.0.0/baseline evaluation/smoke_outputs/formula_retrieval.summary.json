@@ -1,0 +1,22 @@
+{
+  "baseline": "formula_retrieval",
+  "train_jsonl": "C:\\Users\\yuanx\\SynologyDrive\\科研\\M2_Pro_文稿\\科研目录\\单晶生长方法生成模型\\modelTraining\\crystal_ai\\model_iterations\\v2.0.0\\data\\splits\\train.tokenized.jsonl",
+  "val_jsonl": "C:\\Users\\yuanx\\SynologyDrive\\科研\\M2_Pro_文稿\\科研目录\\单晶生长方法生成模型\\modelTraining\\crystal_ai\\model_iterations\\v2.0.0\\data\\splits\\val.tokenized.jsonl",
+  "num_return_sequences": 3,
+  "n_samples": 10,
+  "n_no_prediction": 0,
+  "method_accuracy_top1": 1.0,
+  "raw_set_precision_top1": 0.7,
+  "raw_set_recall_top1": 0.5566666666666666,
+  "raw_set_f1_top1": 0.6047619047619046,
+  "adtv_set_precision_top1": 0.4,
+  "adtv_set_recall_top1": 0.4,
+  "adtv_set_f1_top1": 0.4,
+  "route_exact_match_top1": 0.3,
+  "route_hit_top3": 0.3,
+  "valid_unique_routes_top3_mean": 3.0,
+  "temp_mae_top1": 94.0,
+  "temp_error_field_count_top1": 20,
+  "duration_mae_top1": 29.333999999999996,
+  "duration_pair_count_top1": 5
+}

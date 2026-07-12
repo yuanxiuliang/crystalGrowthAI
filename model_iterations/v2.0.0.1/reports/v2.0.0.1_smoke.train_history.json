@@ -1,0 +1,40 @@
+{
+  "run_name": "v2.0.0.1_smoke",
+  "best_epoch": 1,
+  "best_val_loss_route": 6.196793927196172,
+  "best_val_loss_legal": 5.952332944561217,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 12.17921148536424,
+      "train_scaffold": 4.729359653584492,
+      "train_react": 4.672551460919454,
+      "train_temp": 3.347588659483951,
+      "train_dur": 2.2070120822366364,
+      "val_loss_legal": 5.952332944561217,
+      "val_loss_route": 6.196793927196172,
+      "val_scaffold": 1.8071215594256367,
+      "val_react": 1.937450324187795,
+      "val_temp": 2.9222834172718355,
+      "val_dur": 1.9821606698936456
+    }
+  ],
+  "loss_weights": {
+    "lambda_react": 1.0,
+    "lambda_temp": 0.5,
+    "lambda_dur": 0.5,
+    "alpha_temp": 0.2,
+    "alpha_dur": 0.2,
+    "tau_temp": 1.0,
+    "tau_dur": 1.0,
+    "label_smoothing": 0.1
+  },
+  "data": {
+    "train_jsonl": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/crystal_ai/model_iterations/v2.0.0.1/data/splits/train.legal.tokenized.jsonl",
+    "val_legal_jsonl": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/crystal_ai/model_iterations/v2.0.0.1/data/splits/val.legal.tokenized.jsonl",
+    "val_route_jsonl": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/crystal_ai/model_iterations/v2.0.0.1/data/splits/val.route.tokenized.jsonl",
+    "n_train": 7042,
+    "n_val_legal": 1244,
+    "n_val_route": 1107
+  }
+}

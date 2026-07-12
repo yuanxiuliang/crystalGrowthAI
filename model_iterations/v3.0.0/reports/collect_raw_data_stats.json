@@ -1,0 +1,497 @@
+{
+  "n_source_files": 47,
+  "n_input_rows": 11668,
+  "n_unique_rows": 10452,
+  "n_duplicate_rows": 1216,
+  "n_conflicting_duplicates": 635,
+  "n_dropped_empty_sample_id": 0,
+  "source_root": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor",
+  "source_patterns": [
+    {
+      "name": "v18_rawdata",
+      "pattern": "runs/v18_*/llm_outputs/rawdata/rawData*.jsonl",
+      "priority": 1
+    },
+    {
+      "name": "openclaw_completed",
+      "pattern": "openclaw/runs/test_*/output/completed.jsonl",
+      "priority": 2
+    }
+  ],
+  "per_source_rows": {
+    "v18_rawdata": 9456,
+    "openclaw_completed": 2212
+  },
+  "file_stats": [
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_from_manual_review_26doi_20260326_202544/llm_outputs/rawdata/rawData_v18_from_manual_review_26doi_20260326_202544.jsonl",
+      "priority": 1,
+      "n_rows": 51,
+      "n_kept_first_seen": 51,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_full_debug_union_20260326_211655/llm_outputs/rawdata/rawData_v18_full_debug_union_20260326_211655.jsonl",
+      "priority": 1,
+      "n_rows": 409,
+      "n_kept_first_seen": 367,
+      "n_duplicate_rows": 42,
+      "n_conflicting_duplicates": 20,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_nonprb_apikey_10583_1300000_20260429_133420/llm_outputs/rawdata/rawData_v18_nonprb_apikey_10583_1300000_20260429_133420.jsonl",
+      "priority": 1,
+      "n_rows": 46,
+      "n_kept_first_seen": 46,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_nonprb_apikey_14338_1300000_20260429_202420/llm_outputs/rawdata/rawData_v18_nonprb_apikey_14338_1300000_20260429_202420.jsonl",
+      "priority": 1,
+      "n_rows": 55,
+      "n_kept_first_seen": 55,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_nonprb_apikey_18633_1300000_20260430_094536/llm_outputs/rawdata/rawData_v18_nonprb_apikey_18633_1300000_20260430_094536.jsonl",
+      "priority": 1,
+      "n_rows": 35,
+      "n_kept_first_seen": 35,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_nonprb_apikey_1_5000_20260426_220740/llm_outputs/rawdata/rawData_v18_nonprb_apikey_1_5000_20260426_220740.jsonl",
+      "priority": 1,
+      "n_rows": 64,
+      "n_kept_first_seen": 64,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_nonprb_apikey_22367_1300000_20260430_193929/llm_outputs/rawdata/rawData_v18_nonprb_apikey_22367_1300000_20260430_193929.jsonl",
+      "priority": 1,
+      "n_rows": 39,
+      "n_kept_first_seen": 39,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_nonprb_apikey_2782_5000_20260427_084737/llm_outputs/rawdata/rawData_v18_nonprb_apikey_2782_5000_20260427_084737.jsonl",
+      "priority": 1,
+      "n_rows": 91,
+      "n_kept_first_seen": 91,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_nonprb_apikey_7782_50000_20260427_161729/llm_outputs/rawdata/rawData_v18_nonprb_apikey_7782_50000_20260427_161729.jsonl",
+      "priority": 1,
+      "n_rows": 21,
+      "n_kept_first_seen": 21,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_nonprb_apikey_8848_50000_20260427_202935/llm_outputs/rawdata/rawData_v18_nonprb_apikey_8848_50000_20260427_202935.jsonl",
+      "priority": 1,
+      "n_rows": 51,
+      "n_kept_first_seen": 51,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_full_download_to_llm_20260330_145145/llm_outputs/rawdata/rawData_v18_prb_full_download_to_llm_20260330_145145.jsonl",
+      "priority": 1,
+      "n_rows": 3,
+      "n_kept_first_seen": 3,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_full_download_to_llm_20260330_145904/llm_outputs/rawdata/rawData_v18_prb_full_download_to_llm_20260330_145904.jsonl",
+      "priority": 1,
+      "n_rows": 45,
+      "n_kept_first_seen": 45,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_full_download_to_llm_20260330_164856/llm_outputs/rawdata/rawData_v18_prb_full_download_to_llm_20260330_164856.jsonl",
+      "priority": 1,
+      "n_rows": 38,
+      "n_kept_first_seen": 38,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_full_download_to_llm_20260330_173904/llm_outputs/rawdata/rawData_v18_prb_full_download_to_llm_20260330_173904.jsonl",
+      "priority": 1,
+      "n_rows": 125,
+      "n_kept_first_seen": 125,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_full_download_to_llm_20260331_115932/llm_outputs/rawdata/rawData_v18_prb_full_download_to_llm_20260331_115932.jsonl",
+      "priority": 1,
+      "n_rows": 9,
+      "n_kept_first_seen": 9,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_full_download_to_llm_20260331_122553/llm_outputs/rawdata/rawData_v18_prb_full_download_to_llm_20260331_122553.jsonl",
+      "priority": 1,
+      "n_rows": 642,
+      "n_kept_first_seen": 642,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_full_download_to_llm_20260401_144200/llm_outputs/rawdata/rawData_v18_prb_full_download_to_llm_20260401_144200.jsonl",
+      "priority": 1,
+      "n_rows": 1334,
+      "n_kept_first_seen": 1334,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_full_download_to_llm_20260403_231003/llm_outputs/rawdata/rawData_v18_prb_full_download_to_llm_20260403_231003.jsonl",
+      "priority": 1,
+      "n_rows": 302,
+      "n_kept_first_seen": 302,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_skip_attempted_20260404_202433/llm_outputs/rawdata/rawData_v18_prb_skip_attempted_20260404_202433.jsonl",
+      "priority": 1,
+      "n_rows": 4485,
+      "n_kept_first_seen": 4485,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_skip_attempted_20260411_195400/llm_outputs/rawdata/rawData_v18_prb_skip_attempted_20260411_195400.jsonl",
+      "priority": 1,
+      "n_rows": 661,
+      "n_kept_first_seen": 661,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_skip_attempted_20260413_093851/llm_outputs/rawdata/rawData_v18_prb_skip_attempted_20260413_093851.jsonl",
+      "priority": 1,
+      "n_rows": 290,
+      "n_kept_first_seen": 290,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_skip_attempted_20260413_202320/llm_outputs/rawdata/rawData_v18_prb_skip_attempted_20260413_202320.jsonl",
+      "priority": 1,
+      "n_rows": 328,
+      "n_kept_first_seen": 328,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_skip_attempted_20260414_100224/llm_outputs/rawdata/rawData_v18_prb_skip_attempted_20260414_100224.jsonl",
+      "priority": 1,
+      "n_rows": 2,
+      "n_kept_first_seen": 2,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_skip_attempted_20260414_101355/llm_outputs/rawdata/rawData_v18_prb_skip_attempted_20260414_101355.jsonl",
+      "priority": 1,
+      "n_rows": 178,
+      "n_kept_first_seen": 178,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_skip_attempted_20260414_211102/llm_outputs/rawdata/rawData_v18_prb_skip_attempted_20260414_211102.jsonl",
+      "priority": 1,
+      "n_rows": 146,
+      "n_kept_first_seen": 146,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "v18_rawdata",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/runs/v18_prb_trial_20260330_141643/llm_outputs/rawdata/rawData_v18_prb_trial_20260330_141643.jsonl",
+      "priority": 1,
+      "n_rows": 6,
+      "n_kept_first_seen": 1,
+      "n_duplicate_rows": 5,
+      "n_conflicting_duplicates": 3,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_101_8588_20260422_141628/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 84,
+      "n_kept_first_seen": 60,
+      "n_duplicate_rows": 24,
+      "n_conflicting_duplicates": 15,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260422_231747/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 206,
+      "n_kept_first_seen": 123,
+      "n_duplicate_rows": 83,
+      "n_conflicting_duplicates": 44,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260423_122645/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 90,
+      "n_kept_first_seen": 41,
+      "n_duplicate_rows": 49,
+      "n_conflicting_duplicates": 36,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260423_202230/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 270,
+      "n_kept_first_seen": 178,
+      "n_duplicate_rows": 92,
+      "n_conflicting_duplicates": 51,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260424_114234/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 157,
+      "n_kept_first_seen": 76,
+      "n_duplicate_rows": 81,
+      "n_conflicting_duplicates": 34,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260424_214103/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 288,
+      "n_kept_first_seen": 46,
+      "n_duplicate_rows": 242,
+      "n_conflicting_duplicates": 97,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260425_111806/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 6,
+      "n_kept_first_seen": 2,
+      "n_duplicate_rows": 4,
+      "n_conflicting_duplicates": 2,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260425_114227/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 27,
+      "n_kept_first_seen": 7,
+      "n_duplicate_rows": 20,
+      "n_conflicting_duplicates": 8,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260425_125017/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 117,
+      "n_kept_first_seen": 59,
+      "n_duplicate_rows": 58,
+      "n_conflicting_duplicates": 20,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260425_195351/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 99,
+      "n_kept_first_seen": 56,
+      "n_duplicate_rows": 43,
+      "n_conflicting_duplicates": 18,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260427_161817/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 65,
+      "n_kept_first_seen": 23,
+      "n_duplicate_rows": 42,
+      "n_conflicting_duplicates": 32,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260427_202552/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 165,
+      "n_kept_first_seen": 77,
+      "n_duplicate_rows": 88,
+      "n_conflicting_duplicates": 51,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260428_114701/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 8,
+      "n_kept_first_seen": 5,
+      "n_duplicate_rows": 3,
+      "n_conflicting_duplicates": 2,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260428_120250/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 140,
+      "n_kept_first_seen": 55,
+      "n_duplicate_rows": 85,
+      "n_conflicting_duplicates": 46,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260428_202023/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 432,
+      "n_kept_first_seen": 214,
+      "n_duplicate_rows": 218,
+      "n_conflicting_duplicates": 135,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_20260429_104345/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 36,
+      "n_kept_first_seen": 15,
+      "n_duplicate_rows": 21,
+      "n_conflicting_duplicates": 10,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_4_6_20260422_121416/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 0,
+      "n_kept_first_seen": 0,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_535_9999_20260422_225715/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 0,
+      "n_kept_first_seen": 0,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_535_9999_20260422_230739/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 0,
+      "n_kept_first_seen": 0,
+      "n_duplicate_rows": 0,
+      "n_conflicting_duplicates": 0,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_7_100_20260422_130247/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 13,
+      "n_kept_first_seen": 6,
+      "n_duplicate_rows": 7,
+      "n_conflicting_duplicates": 2,
+      "n_dropped_empty_sample_id": 0
+    },
+    {
+      "source_name": "openclaw_completed",
+      "source_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/growth_data_extractor/openclaw/runs/test_7_50_20260422_122030/output/completed.jsonl",
+      "priority": 2,
+      "n_rows": 9,
+      "n_kept_first_seen": 0,
+      "n_duplicate_rows": 9,
+      "n_conflicting_duplicates": 9,
+      "n_dropped_empty_sample_id": 0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "domains": {
+    "outlook.com": 1
+  },
+  "updated_at": "2026-05-06T04:39:45Z",
+  "version": 1,
+  "visitors_by_ip": {
+    "127.0.0.1": {
+      "domain": "outlook.com",
+      "email": "yuanxiuliang8@outlook.com",
+      "first_seen": "2026-05-06T04:32:47Z",
+      "last_seen": "2026-05-06T04:32:47Z"
+    }
+  }
+}

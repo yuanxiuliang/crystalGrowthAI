@@ -1,0 +1,22 @@
+{
+  "n_input": 10452,
+  "n_structure_legal": 8286,
+  "n_supervised_legal": 3778,
+  "drop_invalid_method": 0,
+  "drop_unparseable_formula": 798,
+  "drop_invalid_growth_structure": 0,
+  "drop_invalid_reactants": 1368,
+  "drop_supervision_incomplete_or_out_of_range": 3475,
+  "drop_supervision_element_uncovered": 1033,
+  "n_structure_element_covered": 7253,
+  "n_structure_element_uncovered": 1033,
+  "n_supervised_element_covered": 3778,
+  "n_supervised_element_uncovered": 0,
+  "input_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/crystal_ai/model_iterations/v3.0.1/data/raw/merged_all.jsonl",
+  "snapshot_path": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/crystal_ai/model_iterations/v3.0.1/data/raw/merged_all.jsonl",
+  "n_legal_raw_candidates": 1189,
+  "n_legal_additives": 296,
+  "max_formula_elems": 9,
+  "n_train": 3236,
+  "n_val": 542
+}

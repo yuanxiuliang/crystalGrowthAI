@@ -1,0 +1,66 @@
+{
+  "train_jsonl": "C:\\Users\\yuanx\\SynologyDrive\\科研\\M2_Pro_文稿\\科研目录\\单晶生长方法生成模型\\modelTraining\\crystal_ai\\model_iterations\\v2.0.0\\data\\splits\\train.tokenized.jsonl",
+  "val_jsonl": "C:\\Users\\yuanx\\SynologyDrive\\科研\\M2_Pro_文稿\\科研目录\\单晶生长方法生成模型\\modelTraining\\crystal_ai\\model_iterations\\v2.0.0\\data\\splits\\val.tokenized.jsonl",
+  "model_summary": "C:\\Users\\yuanx\\SynologyDrive\\科研\\M2_Pro_文稿\\科研目录\\单晶生长方法生成模型\\modelTraining\\crystal_ai\\model_iterations\\v2.0.0\\reports\\v2.0.0_run1.eval.summary.json",
+  "random_runs": 100,
+  "seed": 20260515,
+  "num_return_sequences": 3,
+  "metrics": [
+    "method_accuracy_top1",
+    "raw_set_f1_top1",
+    "adtv_set_f1_top1",
+    "route_exact_match_top1",
+    "route_hit_top3",
+    "temp_mae_top1"
+  ],
+  "rows": [
+    {
+      "method": "frequency_random",
+      "method_accuracy_top1": 0.7045940959409596,
+      "method_accuracy_top1_std": 0.01641438102139975,
+      "raw_set_f1_top1": 0.0320498935259083,
+      "raw_set_f1_top1_std": 0.004545796242912628,
+      "adtv_set_f1_top1": 0.3363687401159726,
+      "adtv_set_f1_top1_std": 0.016093605056867185,
+      "route_exact_match_top1": 0.0,
+      "route_exact_match_top1_std": 0.0,
+      "route_hit_top3": 0.0,
+      "route_hit_top3_std": 0.0,
+      "temp_mae_top1": 305.6119269709653,
+      "temp_mae_top1_std": 8.311499696288502
+    },
+    {
+      "method": "element_constrained_frequency_random",
+      "method_accuracy_top1": 0.7026937269372692,
+      "method_accuracy_top1_std": 0.01760918251415966,
+      "raw_set_f1_top1": 0.4001026478646409,
+      "raw_set_f1_top1_std": 0.00931978744419556,
+      "adtv_set_f1_top1": 0.3299800123001231,
+      "adtv_set_f1_top1_std": 0.012846343039564471,
+      "route_exact_match_top1": 0.027343173431734324,
+      "route_exact_match_top1_std": 0.007306935665573998,
+      "route_hit_top3": 0.07520295202952028,
+      "route_hit_top3_std": 0.009301631862611258,
+      "temp_mae_top1": 304.61443827800684,
+      "temp_mae_top1_std": 8.181246285906264
+    },
+    {
+      "method": "formula_retrieval",
+      "method_accuracy_top1": 0.8597785977859779,
+      "raw_set_f1_top1": 0.6173563521349508,
+      "adtv_set_f1_top1": 0.5458618871903005,
+      "route_exact_match_top1": 0.2029520295202952,
+      "route_hit_top3": 0.2988929889298893,
+      "temp_mae_top1": 139.35729613733906
+    },
+    {
+      "method": "model_v2.0.0_run1",
+      "method_accuracy_top1": 0.9206642066420664,
+      "raw_set_f1_top1": 0.7989752559863257,
+      "adtv_set_f1_top1": 0.6230627306273062,
+      "route_exact_match_top1": 0.43911439114391143,
+      "route_hit_top3": 0.5479704797047971,
+      "temp_mae_top1": 129.18737474949899
+    }
+  ]
+}

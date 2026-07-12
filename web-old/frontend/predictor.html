@@ -1,0 +1,95 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="predictor.title">Crystal Growth Method Demo</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <nav class="global-nav" aria-label="Primary navigation">
+      <div class="global-nav-inner">
+        <a class="logo-text" href="/" data-i18n="nav.logo">AI for Crystal</a>
+        <div class="nav-links" id="nav-links">
+          <a class="nav-link" href="/" data-i18n="nav.home">Home</a>
+          <a class="nav-link nav-link-active" href="/predictor" data-i18n="nav.model">Model</a>
+          <a class="nav-link" href="/search" data-i18n="nav.database">Database</a>
+          <a class="nav-link" href="/blog" data-i18n="nav.blog">Blog</a>
+          <a class="nav-link" href="/contact" data-i18n="nav.contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button class="lang-toggle" id="lang-toggle" type="button">中文</button>
+          <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-controls="nav-links"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+            data-i18n-aria-label="nav.menuAria"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="page">
+      <header class="header">
+        <h1 data-i18n="predictor.h1">Data-driven AI for single-crystal growth</h1>
+      </header>
+
+      <main class="content">
+        <section class="card">
+          <h2 data-i18n="predictor.inputTitle">Prediction input</h2>
+          <form id="predict-form">
+            <label for="formula-input" data-i18n="predictor.formulaLabel">Target crystal formula</label>
+            <input
+              id="formula-input"
+              type="text"
+              placeholder="e.g. FeSe, Bi2Se3, ZnS"
+              data-i18n-placeholder="predictor.inputPlaceholder"
+              required
+            />
+            <button type="submit" data-i18n="predictor.predictBtn">Predict</button>
+          </form>
+          <div id="status" class="status"></div>
+        </section>
+
+        <section class="card" id="result-card">
+          <h2 data-i18n="predictor.resultTitle">Predicted growth recipe</h2>
+          <div id="result-text">
+            <p class="summary" data-i18n="predictor.defaultSummary">
+              The predicted growth recipe will appear here after you enter a formula on the
+              left and run a prediction.
+            </p>
+            <hr class="divider" />
+            <div class="kv-table">
+              <div class="kv-row">
+                <span class="kv-key" data-i18n="predictor.waitingKey">Growth method</span>
+                <span class="kv-value kv-muted" data-i18n="predictor.waitingValue">Waiting for input...</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <p data-i18n-html="footer.note">
+            Note: this is a demonstration using a dummy-trained model. Predictions are for
+            illustration only and are <strong>not</strong> experimental recommendations.
+          </p>
+          <p class="maintainer">
+            <span data-i18n="footer.maintained">Maintained by</span>
+            <strong>Xiuliang Yuan</strong>
+            (<a href="mailto:yuanxiuliang8@outlook.com">yuanxiuliang8@outlook.com</a>)
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="/static/i18n.js"></script>
+    <script src="/static/main.js"></script>
+  </body>
+</html>

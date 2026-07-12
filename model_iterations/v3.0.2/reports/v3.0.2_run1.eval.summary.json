@@ -1,0 +1,22 @@
+{
+  "run_name": "v3.0.2_run1",
+  "checkpoint": "/Users/yuanx/Documents/科研目录/单晶生长方法生成模型/modelTraining/crystal_ai/model_iterations/v3.0.2/models/v3.0.2_run1.best.pth",
+  "val_jsonl": "model_iterations/v3.0.2/data/splits/val.objects.jsonl",
+  "device": "cpu",
+  "beam_size": 20,
+  "num_return_sequences": 3,
+  "n_samples": 542,
+  "n_no_prediction": 0,
+  "method_accuracy_top1": 0.9040590405904059,
+  "raw_set_precision_top1": 0.5118806009488656,
+  "raw_set_recall_top1": 0.7393032858900022,
+  "raw_set_f1_top1": 0.5875355476831503,
+  "adtv_set_precision_top1": 0.05781057810578103,
+  "adtv_set_recall_top1": 0.1757380073800738,
+  "adtv_set_f1_top1": 0.08492795642242128,
+  "raw_count_accuracy_top1": 0.07380073800738007,
+  "adtv_count_accuracy_top1": 0.01107011070110701,
+  "route_exact_match_top1": 0.0,
+  "route_hit_top3": 0.0,
+  "valid_unique_routes_top3_mean": 3.0
+}
